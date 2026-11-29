@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>第1回 基本操作（iPhone編）｜スマホの使い方 知りたい講座</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;background:#222;overflow:hidden;font-family:"Meiryo","メイリオ",sans-serif;color:#222}
+#stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;background:#fff;transform-origin:center center;overflow:hidden}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column}
+.head{height:110px;display:flex;align-items:center;padding:0 48px;gap:28px;color:#fff;flex-shrink:0}
+.ios .head{background:#185FA5}
+.and .head{background:#3B6D11}
+.gen .head{background:#5F5E5A}
+.tag{font-size:42px;font-weight:bold;background:#fff;padding:4px 26px;border-radius:14px}
+.ios .tag{color:#185FA5}.and .tag{color:#3B6D11}
+.sec{font-size:40px;font-weight:bold}
+.no{margin-left:auto;font-size:34px}
+.body{flex:1;display:flex;align-items:center;padding:6px 48px 24px;gap:40px}
+.ph{height:676px;flex-shrink:0;display:flex;justify-content:center}
+.ph svg{height:676px;width:auto}
+.tx{flex:1;display:flex;flex-direction:column;gap:30px}
+.main{font-size:58px;font-weight:bold;line-height:1.4}
+.main em{font-style:normal;color:#D85A30}
+.sub{font-size:38px;line-height:1.55;color:#333}
+.note{font-size:30px;line-height:1.5;padding:16px 24px;border-radius:12px;border:3px solid}
+.note b{display:block;font-size:28px}
+.old{border-color:#B4B2A9;background:#F1EFE8;color:#444441}
+.gx{border-color:#97C459;background:#EAF3DE;color:#27500A}
+.warn{border-color:#E24B4A;background:#FCEBEB;color:#791F1F}
+.scene{background:#FAEEDA;align-items:center;justify-content:center;text-align:center;gap:30px}
+.scene .emo{font-size:150px;line-height:1}
+.scene h1{font-size:68px;color:#633806}
+.scene p{font-size:48px;color:#412402}
+.scene .lbl{font-size:34px;color:#854F0B;background:#fff;padding:6px 30px;border-radius:40px}
+.info .body{flex-direction:column;align-items:stretch;justify-content:center;gap:26px;padding:30px 90px}
+.info h2{font-size:60px}
+.info li{font-size:44px;line-height:1.6;margin-left:60px}
+.cards{display:flex;gap:40px}
+.card{flex:1;border:4px solid;border-radius:20px;padding:30px 36px}
+.card h3{font-size:50px;margin-bottom:14px}
+.card p{font-size:36px;line-height:1.55}
+.practice{background:#E1F5EE;align-items:center;justify-content:center;gap:34px}
+.practice h1{font-size:86px;color:#085041}
+.practice ul{list-style:none}
+.practice li{font-size:46px;line-height:1.8;color:#04342C}
+.practice li:before{content:"□ ";color:#0F6E56}
+.title{background:#185FA5;color:#fff;align-items:center;justify-content:center;text-align:center;gap:40px}
+.title h1{font-size:100px}
+.title p{font-size:48px}
+table.sum{border-collapse:collapse;width:100%;font-size:29px}
+table.sum th,table.sum td{border:2px solid #B4B2A9;padding:5px 14px;text-align:left;line-height:1.4}
+table.sum th{background:#F1EFE8}
+table.sum td.i{color:#0C447C}table.sum td.a{color:#27500A}
+.practice .prog{position:absolute;top:0;left:0;right:0}
+.prog{height:58px;display:flex;flex-shrink:0;border-bottom:2px solid #D3D1C7}
+.prog div{flex:1;display:flex;align-items:center;justify-content:center;font-size:26px;color:#888780;background:#F1EFE8;border-right:2px solid #fff}
+.prog div.done{color:#5F5E5A;background:#E4E2DA}
+.prog div.cur{color:#fff;background:#D85A30;font-weight:bold}
+.road{display:flex;gap:14px;width:1540px}
+.road div{flex:1;white-space:nowrap;border:3px solid #EF9F27;border-radius:16px;padding:14px 4px;font-size:26px;color:#854F0B;background:#fff;text-align:center;line-height:1.3}
+.road div.done{background:#F1EFE8;border-color:#D3D1C7;color:#888780}
+.road div.cur{background:#D85A30;border-color:#D85A30;color:#fff;font-weight:bold;transform:scale(1.08)}
+.road small{display:block;font-size:22px}
+
+/* ===== チラシ風テーマ ===== */
+html,body{font-family:"HG丸ｺﾞｼｯｸM-PRO","HGMaruGothicMPRO","M PLUS Rounded 1c","BIZ UDPGothic","Meiryo","メイリオ",sans-serif}
+#stage{background:linear-gradient(180deg,#BFE4FF 0%,#E3F4FF 55%,#F6FCFF 100%)}
+#stage:before,#stage:after{content:"";position:absolute;border-radius:50%;background:#fff;opacity:.7;z-index:0}
+#stage:before{width:420px;height:120px;left:-80px;top:40px;box-shadow:260px 30px 0 -20px #fff}
+#stage:after{width:360px;height:100px;right:-60px;bottom:70px;box-shadow:-220px 20px 0 -18px #fff}
+#sl{position:absolute;inset:0;z-index:1}
+.slide{background:transparent}
+.head{margin:16px 24px 0;border-radius:26px;height:96px}
+.ios .head{background:#1F5FBF}.and .head{background:#2E9A3E}.gen .head{background:#E4387E}
+.ios .tag{color:#1F5FBF}.and .tag{color:#2E9A3E}
+.tag{border-radius:40px}
+.prog{margin:10px 24px 0;border-radius:18px;overflow:hidden;border:none;height:52px}
+.prog div{background:#fff;color:#8a8a8a;border-right:2px solid #E3F4FF}
+.prog div.done{background:#FDE3EE;color:#B0306A}
+.prog div.cur{background:#E4387E}
+.body{background:#fff;margin:12px 24px 20px;border-radius:30px;box-shadow:0 4px 0 #A9D4F5}
+.main em{color:#E4387E}
+.note{border-radius:18px}
+.scene{gap:26px}
+.scene h1{background:#FFE14D;color:#1D3F8F;padding:14px 48px;border-radius:20px;box-shadow:0 6px 0 #F2B705}
+.scene p{color:#1D3F8F}
+.road div{border-color:#F7A8C8;color:#B0306A;border-radius:22px}
+.road div.done{background:#F3F3F3;border-color:#ddd;color:#999}
+.road div.cur{background:#E4387E;border-color:#E4387E}
+.practice h1{background:#2E9A3E;color:#fff;padding:12px 60px;border-radius:50px;box-shadow:0 6px 0 #1E6B29}
+.practice ul{background:#fff;border-radius:30px;padding:30px 60px;border:4px solid #9CD67E}
+.practice li{color:#1E4D22}
+.practice li:before{color:#2E9A3E}
+.info .body{padding:30px 80px}
+.info h2{color:#1D3F8F}
+.info li::marker{color:#E4387E}
+.card{border-radius:26px;background:#fff}
+table.sum th{background:#FDE3EE;color:#8C1F50}
+.title{background:transparent;color:#1D3F8F;gap:28px}
+.title .rib{background:#FFE14D;color:#1D3F8F;font-size:40px;font-weight:bold;padding:10px 50px;border-radius:14px;transform:rotate(-2deg);box-shadow:0 5px 0 #F2B705}
+.title h1{font-size:104px;line-height:1.25;color:#1D3F8F;text-shadow:0 0 0 #fff,4px 4px 0 #fff,-4px -4px 0 #fff,4px -4px 0 #fff,-4px 4px 0 #fff,0 10px 0 #A9D4F5}
+.title h1 span{color:#E4387E}
+.title .grp{background:#E4387E;color:#fff;font-size:64px;font-weight:bold;padding:14px 70px;border-radius:60px;box-shadow:0 7px 0 #A8215A}
+.title p{font-size:40px;color:#1D3F8F}
+.title .emo{font-size:120px;line-height:1}
+#bar{background:#E4387E}
+.practice{padding-top:70px}
+.practice ul{max-width:1480px}
+.practice li{font-size:38px;line-height:1.5;margin:6px 0 14px}
+.practice .pd{font-size:27px;line-height:1.55;color:#333;margin-left:58px;font-weight:normal}
+.practice .pd span{display:inline-block;font-size:22px;font-weight:bold;color:#fff;border-radius:20px;padding:1px 14px;margin-right:12px;vertical-align:2px}
+.practice .pi{background:#1F5FBF}.practice .pa{background:#2E9A3E}.practice .pn{background:#E4387E}
+.practice h1{font-size:54px}
+.slide.practice{gap:18px;padding-top:66px}
+.practice ul{padding:20px 50px}
+.practice li{font-size:34px;margin:4px 0 10px}
+.practice .pd{font-size:25px;line-height:1.5}
+.title:has(.tm){padding-bottom:190px;gap:20px}
+.title .tm{position:absolute;left:60px;right:60px;bottom:30px;font-size:20px;line-height:1.6;color:#555;text-align:center}
+.title .tm .back{display:inline-block;font-size:30px;font-weight:bold;color:#fff;background:#1F5FBF;padding:8px 36px;border-radius:30px;text-decoration:none;margin-bottom:12px}
+#pg{position:absolute;right:24px;bottom:14px;font-size:24px;color:#888}
+#bar{position:absolute;left:0;bottom:0;height:8px;background:#D85A30}
+</style>
+</head>
+<body>
+<div id="stage"><div id="sl"></div><div id="pg"></div><div id="bar"></div></div>
+<script>
+const OS="i";
+const OR="#D85A30";
+function T(x,y,s,size,o){o=o||{};return `<text x="${x}" y="${y}" font-size="${size}" fill="${o.f||'#222'}" text-anchor="${o.a||'start'}" font-weight="${o.b?'bold':'normal'}" font-family="Meiryo,メイリオ,sans-serif">${s}</text>`}
+function R(x,y,w,h,f,o){o=o||{};return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.rx==null?10:o.rx}" fill="${f}" ${o.s?`stroke="${o.s}" stroke-width="${o.sw||2}"`:''}/>`}
+
+/* ---------- screens (252 x 592) ---------- */
+function status(c){return T(22,30,"10:09",18,{f:c||'#222',b:1})}
+const APPS_I=[["電話","#3B6D11"],["メール","#378ADD"],["写真","#EF9F27"],["カメラ","#5F5E5A"],["時計","#2C2C2A"],["天気","#85B7EB"],["地図","#97C459"],["設定","#888780"],["カレンダー","#E24B4A"],["メモ","#FAC775"],["App Store","#378ADD"],["ヘルスケア","#ED93B1"]];
+const APPS_A=[["電話","#378ADD"],["メッセージ","#1D9E75"],["フォト","#EF9F27"],["カメラ","#5F5E5A"],["時計","#534AB7"],["カレンダー","#378ADD"],["マップ","#639922"],["設定","#888780"],["Chrome","#E24B4A"],["Gmail","#D85A30"],["Play ストア","#1D9E75"],["連絡帳","#185FA5"]];
+function home(os){
+  let a=os=='i'?APPS_I:APPS_A, s=R(0,0,252,592,os=='i'?'#DCE8F6':'#E6EFE0',{rx:0})+status();
+  a.forEach((p,k)=>{let c=k%4,r=Math.floor(k/4),x=14+c*58,y=60+r*88;
+    s+=R(x,y,48,48,p[1],{rx:12});
+    if(p[0]=="設定") s+=`<circle cx="${x+24}" cy="${y+24}" r="13" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="5 3"/>`;
+    s+=T(x+24,y+66,p[0],p[0]=="設定"?15:11,{a:'middle',b:p[0]=="設定"})});
+  return s;}
+const HOME_SET={x:204,y:172};
+function list(title,items,o){o=o||{};let s=R(0,0,252,592,'#F2F2F7',{rx:0})+status();
+  let y=48; if(o.back) s+=T(14,y+26,"＜",22,{f:'#185FA5'});
+  s+=T(126,y+28,title,22,{a:'middle',b:1}); y+=50;
+  if(o.search){s+=R(12,y,228,40,'#E0E0E6',{rx:12})+T(26,y+27,"🔍 "+(o.q||"検索"),18,{f:o.q?'#222':'#888'});y+=56;}
+  s+=R(10,y,232,items.length*58,'#fff',{rx:14});
+  items.forEach((t,k)=>{let yy=y+k*58; s+=T(24,yy+37,t,t.length>10?17:20,{b:k===o.hi});
+    s+=T(228,yy+37,"›",22,{f:'#aaa',a:'end'}); if(k<items.length-1) s+=`<line x1="20" x2="232" y1="${yy+58}" y2="${yy+58}" stroke="#ddd"/>`;});
+  return {svg:s,tap:o.hi==null?null:{x:126,y:y+o.hi*58+29}};}
+function slider(label){let s=R(0,0,252,592,'#F2F2F7',{rx:0})+status()+T(14,74,"＜",22,{f:'#185FA5'})+T(126,76,label,22,{a:'middle',b:1});
+  s+=R(10,110,232,240,'#fff',{rx:14});
+  s+=`<text x="126" y="250" text-anchor="middle" font-family="Meiryo" font-weight="bold" fill="#222" font-size="20">文字の大きさ<animate attributeName="font-size" values="20;20;36;36;20" keyTimes="0;0.15;0.6;0.9;1" dur="4s" repeatCount="indefinite"/></text>`;
+  s+=R(10,400,232,90,'#fff',{rx:14})+T(28,455,"あ",18)+T(224,460,"あ",34,{a:'end'});
+  s+=`<line x1="56" x2="196" y1="446" y2="446" stroke="#bbb" stroke-width="6" stroke-linecap="round"/>`;
+  s+=`<circle cx="80" cy="446" r="14" fill="#fff" stroke="#888" stroke-width="2"><animate attributeName="cx" values="80;80;180;180;80" keyTimes="0;0.15;0.6;0.9;1" dur="4s" repeatCount="indefinite"/></circle>`;
+  return s;}
+function lock(){let s=R(0,0,252,592,'#24344D',{rx:0})+T(126,40,"",10);
+  s+=T(126,120,"月曜日 10月6日",18,{f:'#fff',a:'middle'})+T(126,200,"10:09",72,{f:'#fff',a:'middle',b:1});
+  s+=`<circle cx="52" cy="528" r="28" fill="#5a6a85"/><circle cx="200" cy="528" r="28" fill="#5a6a85"/>`;
+  s+=R(45,512,14,10,'#fff',{rx:2})+`<path d="M45 522 L59 522 L56 546 L48 546 Z" fill="#fff"/>`;
+  s+=R(186,518,28,20,'#fff',{rx:4})+`<circle cx="200" cy="528" r="6" fill="#5a6a85"/>`;
+  s+=T(52,580,"ライト",13,{f:'#fff',a:'middle'})+T(200,580,"カメラ",13,{f:'#fff',a:'middle'});
+  return s;}
+const CC_TILES=[["機内モード",14,70,52,52],["Wi‑Fi",72,70,52,52],["再生中",132,70,108,110],["Bluetooth",14,128,52,52],["モバイル通信",72,128,52,52],["集中モード",14,196,110,52],["明るさ",132,196,50,110],["音量",190,196,50,110],["画面ミラー",14,254,52,52],["消音",72,254,52,52],["ライト",14,322,52,52],["タイマー",72,322,52,52],["計算機",132,322,52,52],["カメラ",190,322,52,52]];
+function cc(hi){let s=R(0,0,252,592,'#2E3440',{rx:0})+status('#fff');
+  let tap=null;CC_TILES.forEach(t=>{let h=t[0]==hi;s+=R(t[1],t[2],t[3],t[4],h?'#fff':'#4C566A',{rx:14});
+    s+=T(t[1]+t[3]/2,t[2]+t[4]/2+5,t[0],t[0].length>4?10:13,{f:h?'#222':'#fff',a:'middle',b:h});if(h)tap={x:t[1]+t[3]/2,y:t[2]+t[4]/2};});
+  return {svg:s,tap};}
+function focus(){let s=R(0,0,252,592,'#2E3440',{rx:0})+status('#fff')+T(126,90,"集中モード",22,{f:'#fff',a:'middle',b:1});
+  ["おやすみモード","パーソナル","睡眠","仕事"].forEach((t,k)=>{s+=R(20,120+k*70,212,58,k?'#4C566A':'#fff',{rx:16})+T(40,157+k*70,(k?"":"🌙 ")+t,20,{f:k?'#fff':'#222',b:!k})});
+  return {svg:s,tap:{x:126,y:149}};}
+const QS_TILES=["インターネット","Bluetooth","サイレントモード","ライト","自動回転","機内モード","バッテリー","位置情報"];
+function qs(hi){let s=R(0,0,252,592,'#EEF2EA',{rx:0})+status();
+  s+=R(14,50,224,32,'#cfd8c8',{rx:16})+R(14,50,130,32,'#639922',{rx:16})+T(30,72,"明るさ",14,{f:'#fff'});
+  let tap=null;QS_TILES.forEach((t,k)=>{let c=k%2,r=Math.floor(k/2),x=14+c*116,y=100+r*70,h=t==hi;
+    s+=R(x,y,108,58,h?'#3B6D11':'#D7E3CC',{rx:20})+T(x+54,y+35,t,t.length>6?13:15,{f:h?'#fff':'#173404',a:'middle',b:h});if(h)tap={x:x+54,y:y+29};});
+  let ph=hi=="電源";s+=`<circle cx="212" cy="420" r="24" fill="${ph?'#3B6D11':'#D7E3CC'}"/><path d="M204 412 A12 12 0 1 0 220 412" fill="none" stroke="${ph?'#fff':'#173404'}" stroke-width="3"/><line x1="212" y1="405" x2="212" y2="420" stroke="${ph?'#fff':'#173404'}" stroke-width="3"/>`;
+  s+=T(212,462,"電源",13,{a:'middle'});if(ph)tap={x:212,y:420};
+  return {svg:s,tap};}
+function volA(){let s=home('a');s+=R(0,0,252,592,'rgba(0,0,0,0.25)',{rx:0});
+  s+=R(196,130,44,220,'#fff',{rx:22})+R(204,230,28,110,'#639922',{rx:14});
+  s+=`<circle cx="218" cy="100" r="22" fill="#fff"/>`+T(218,108,"🔔",20,{a:'middle'});
+  return {svg:s,tap:{x:218,y:100}};}
+function toast(base,txt,dark){return base+R(26,40,200,48,dark?'#fff':'#333',{rx:24})+T(126,71,txt,17,{f:dark?'#222':'#fff',a:'middle',b:1});}
+function shot(os){let s=home(os)+`<rect width="252" height="592" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.4;0.45;0.55;1" dur="3s" repeatCount="indefinite"/></rect>`;
+  s+=`<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5;0.55;1" dur="3s" repeatCount="indefinite"/>`+R(14,440,72,130,'#fff',{rx:8,s:'#888',sw:3})+R(20,446,60,118,os=='i'?'#DCE8F6':'#E6EFE0',{rx:4})+`</g>`;
+  return s;}
+function thumb(os){let s=home(os)+R(14,440,72,130,'#fff',{rx:8,s:OR,sw:4})+R(20,446,60,118,os=='i'?'#DCE8F6':'#E6EFE0',{rx:4});return s;}
+function powerI(sos){let s=R(0,0,252,592,'#3a3a3c',{rx:0});
+  s+=R(16,60,220,60,'#5a5a5e',{rx:30})+`<circle cx="46" cy="90" r="26" fill="#fff"/>`+T(140,97,"スライドで電源オフ",15,{f:'#fff',a:'middle'});
+  if(sos){s+=R(16,300,220,60,'#5a5a5e',{rx:30})+`<circle cx="46" cy="330" r="26" fill="#fff"/>`+T(140,337,"メディカルID",15,{f:'#fff',a:'middle'});
+    s+=R(16,380,220,60,'#5a5a5e',{rx:30})+`<circle cx="46" cy="410" r="26" fill="#E24B4A"/>`+T(46,416,"SOS",14,{f:'#fff',a:'middle',b:1})+T(140,417,"緊急SOS",17,{f:'#fff',a:'middle',b:1});}
+  s+=`<circle cx="126" cy="520" r="32" fill="#5a5a5e"/>`+T(126,528,"✕",22,{f:'#fff',a:'middle'})+T(126,575,"キャンセル",14,{f:'#fff',a:'middle'});
+  return s;}
+function blackText(t){return R(0,0,252,592,'#000',{rx:0})+`<circle cx="126" cy="280" r="40" fill="#444"/>`+T(126,360,t,16,{f:'#ccc',a:'middle'});}
+function powerA(hi){let s=home('a')+R(0,0,252,592,'rgba(0,0,0,0.55)',{rx:0});let tap=null;
+  [["電源を切る",120],["再起動",200],["緊急通報",280]].forEach(p=>{let h=p[0]==hi;s+=R(36,p[1],180,62,h?'#3B6D11':'#fff',{rx:20})+T(126,p[1]+39,p[0],20,{f:h?'#fff':(p[0]=="緊急通報"?'#A32D2D':'#222'),a:'middle',b:1});if(h)tap={x:126,y:p[1]+31};});
+  return {svg:s,tap};}
+function countdown(btn){let s=R(0,0,252,592,'#A32D2D',{rx:0})+T(126,100,"緊急通報まで",22,{f:'#fff',a:'middle',b:1});
+  for(let i=5;i>=1;i--){let k=5-i;s+=`<text x="126" y="300" text-anchor="middle" font-size="140" font-weight="bold" fill="#fff" opacity="0" font-family="Meiryo">${i}<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;${(k/5).toFixed(2)};${((k+0.95)/5).toFixed(2)};${((k+1)/5).toFixed(2)};1" calcMode="discrete" dur="5s" repeatCount="indefinite"/></text>`;}
+  s+=R(46,470,160,64,'#fff',{rx:32})+T(126,512,btn,22,{f:'#A32D2D',a:'middle',b:1});
+  return {svg:s,tap:{x:126,y:502}};}
+
+/* ---------- phone frame + animations ---------- */
+function btnDefs(os){return os=='i'?{act:[-14,150,10,44,'L','アクションボタン'],up:[-14,215,10,66,'L','音量（上）'],dn:[-14,295,10,66,'L','音量（下）'],side:[324,220,10,110,'R','サイドボタン']}
+                                  :{pw:[324,170,10,70,'R','電源ボタン'],up:[324,270,10,66,'R','音量（上）'],dn:[324,340,10,66,'R','音量（下）']};}
+function phone(os,screen,anim){
+  anim=anim||{};let B=btnDefs(os),pr=anim.t=='btn'?anim.ids:[],L0=-24,R0=344;pr.forEach(k=>{let b=B[k];if(b[4]=='L')L0=Math.min(L0,-44-b[5].length*31);else R0=Math.max(R0,362+b[5].length*31)});let s=`<svg viewBox="${L0} 0 ${R0-L0} 640" xmlns="http://www.w3.org/2000/svg">`;
+  s+=`<defs><clipPath id="scr"><rect x="34" y="24" width="252" height="592" rx="28"/></clipPath></defs>`;
+  let pressed=anim.t=='btn'?anim.ids:[];
+  for(let k in B){let b=B[k],on=pressed.includes(k),dx=b[4]=='L'?6:-6,dur=anim.mode=='five'?3:(anim.mode=='long'?4:2.5);
+    let vals=anim.mode=='five'?`${b[0]};${b[0]+dx};${b[0]};${b[0]+dx};${b[0]};${b[0]+dx};${b[0]};${b[0]+dx};${b[0]};${b[0]+dx};${b[0]};${b[0]}`:`${b[0]};${b[0]};${b[0]+dx};${b[0]+dx};${b[0]};${b[0]}`;
+    let kt=anim.mode=='five'?`0;0.08;0.16;0.24;0.32;0.4;0.48;0.56;0.64;0.72;0.8;1`:(anim.mode=='long'?`0;0.1;0.15;0.8;0.85;1`:`0;0.3;0.35;0.55;0.6;1`);
+    s+=`<rect x="${b[0]}" y="${b[1]}" width="${b[2]}" height="${b[3]}" rx="3" fill="${on?OR:'#9a9890'}">${on?`<animate attributeName="x" values="${vals}" keyTimes="${kt}" dur="${dur}s" repeatCount="indefinite"/>`:''}</rect>`;
+    if(on){let lx=b[4]=='L'?-30:350,cy=b[1]+b[3]/2;
+      s+=T(lx,cy+11,b[5],30,{f:OR,b:1,a:b[4]=='L'?'end':'start'});
+      s+=`<circle cx="${b[4]=='L'?-9:329}" cy="${cy}" r="10" fill="none" stroke="${OR}" stroke-width="5" opacity="0"><animate attributeName="r" values="10;10;36;10" keyTimes="0;0.3;0.6;1" dur="${dur}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3;0.35;0.7" dur="${dur}s" repeatCount="indefinite"/></circle>`;}}
+  s+=`<rect x="20" y="10" width="280" height="620" rx="44" fill="#1b1b1b"/>`;
+  s+=`<g clip-path="url(#scr)"><g transform="translate(34,24)">${screen}`;
+  if(anim.t=='tap'&&anim.x!=null){let d=anim.hold?3.5:2.2;
+    s+=`<circle cx="${anim.x}" cy="${anim.y}" r="14" fill="${OR}" opacity="0.85"><animate attributeName="opacity" values="0;0.85;0.85;0" keyTimes="0;0.2;${anim.hold?0.85:0.5};1" dur="${d}s" repeatCount="indefinite"/></circle>`;
+    s+=`<circle cx="${anim.x}" cy="${anim.y}" r="16" fill="none" stroke="${OR}" stroke-width="5"><animate attributeName="r" values="16;${anim.hold?34:40};16" dur="${d}s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="${d}s" repeatCount="indefinite"/></circle>`;}
+  if(anim.t=='swipe'){let a=anim,d=a.n==2?4:2.6;
+    let xs=a.n==2?`${a.x1};${a.x2};${a.x1};${a.x2};${a.x2}`:`${a.x1};${a.x1};${a.x2};${a.x2}`,ys=a.n==2?`${a.y1};${a.y2};${a.y1};${a.y2};${a.y2}`:`${a.y1};${a.y1};${a.y2};${a.y2}`,kt=a.n==2?`0;0.35;0.45;0.8;1`:`0;0.15;0.7;1`;
+    s+=`<line x1="${a.x1}" y1="${a.y1}" x2="${a.x2}" y2="${a.y2}" stroke="${OR}" stroke-width="4" stroke-dasharray="8 8" opacity="0.6"/>`;
+    s+=`<circle r="18" fill="${OR}" opacity="0.85"><animate attributeName="cx" values="${xs}" keyTimes="${kt}" dur="${d}s" repeatCount="indefinite"/><animate attributeName="cy" values="${ys}" keyTimes="${kt}" dur="${d}s" repeatCount="indefinite"/></circle>`;}
+  s+=`</g></g></svg>`;return s;}
+
+/* ---------- slide builders ---------- */
+const SL=[];
+const SECS=["ライト","文字を大きくする","音を消す・電源","スクリーンショット","緊急SOS"];let CUR=0;
+function prog(){if(!CUR||CUR>5)return '';return `<div class="prog">${SECS.map((n,i)=>`<div class="${i+1<CUR?'done':i+1==CUR?'cur':''}">${i+1<CUR?'✓ ':''}${'①②③④⑤'[i]} ${n}</div>`).join('')}</div>`}
+function road(){return `<div class="road">${SECS.map((n,i)=>`<div class="${i+1<CUR?'done':i+1==CUR?'cur':''}"><small>${i+1<CUR?'おわり':i+1==CUR?'▼ いまここ':'このあと'}</small>${'①②③④⑤'[i]} ${n}</div>`).join('')}</div>`}
+function title(h,p){SL.push(`<div class="slide title"><h1>${h}</h1><p>${p}</p></div>`)}
+function scene(emo,h,p,lbl){SL.push(`<div class="slide scene">${road()}<div class="emo">${emo}</div><h1>${h}</h1><p>${p}</p></div>`)}
+function info(sec,h,items,html){if(OS!=="all"&&((OS=="i"&&/（Android）/.test(sec))||(OS=="a"&&/（iPhone）/.test(sec))||h=="自分のスマホはどちら？"))return;if(OS!=="all"&&html&&html.includes('class="sum"')){html=html.replace(OS=="i"?/<th>Android<\/th>|<td class="a">.*?<\/td>/g:/<th>iPhone<\/th>|<td class="i">.*?<\/td>/g,"");}SL.push(`<div class="slide gen info"><div class="head"><span class="sec">${sec}</span></div>${prog()}<div class="body">${h?`<h2>${h}</h2>`:''}${items?`<ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul>`:''}${html||''}</div></div>`)}
+const NOTE={i:{"ライトをつける":"マークがないときは、右上から下へなぞってタップ","ライトを消す":"声でも消せます（「Siri、フラッシュライトをオフ」）","マナーモードにして、元に戻す":"戻すときは同じ操作で「消音モード オフ」","サイレントモードにして、元に戻す":"戻すときは同じボタンをタップ","文字の大きさの画面を出す":null,"緊急SOSの画面を開く":null},a:{"ライトを消す":"声でも消せます（「OK Google、ライトを消して」）","マナーモードにして、元に戻す":"戻すときは同じ操作で「着信音」","そのまま待って保存する":null}};
+function practice(items){if(OS!=="all")items=items.map(x=>{if(typeof x=="string")return x;let y=Object.assign({},x);if(OS=="i")delete y.a;else delete y.i;if(OS=="a"&&/^iPhoneは右上/.test(y.t))y.t="そのまま待って保存する";if(OS=="i")y.t=y.t.replace(/^iPhoneは/,"");const N=NOTE[OS][y.t];if(N!==undefined){if(N===null)delete y.n;else y.n=N;}return y;});SL.push(`<div class="slide practice">${prog()}<h1>やってみましょう</h1><ul>${items.map(i=>typeof i=='string'?`<li>${i}</li>`:`<li>${i.t}<div class="pd">${i.i?`<div><span class="pi">iPhone</span>${i.i}</div>`:''}${i.a?`<div><span class="pa">Android</span>${i.a}</div>`:''}${i.n?`<div><span class="pn">ポイント</span>${i.n}</div>`:''}</div></li>`).join('')}</ul></div>`)}
+/* practice item: "文字列" または {t:"見出し", i:"iPhoneの手順要点", a:"Androidの手順要点", n:"共通のポイント（任意）"} */
+function step(os,sec,no,main,screen,anim,sub,notes){if(OS!=="all"&&os!==OS)return;
+  let n=(notes||[]).map(x=>`<div class="note ${x[0]}"><b>${x[1]}</b>${x[2]}</div>`).join('');
+  SL.push(`<div class="slide ${os=='i'?'ios':'and'}"><div class="head"><span class="tag">${os=='i'?'iPhone':'Android'}</span><span class="sec">${sec}</span><span class="no">${no}</span></div>${prog()}
+  <div class="body"><div class="ph">${phone(os,screen,anim)}</div><div class="tx"><div class="main">${main}</div>${sub?`<div class="sub">${sub}</div>`:''}${n}</div></div></div>`);}
+const OLD=(t)=>['old','ホームボタンのあるiPhoneの場合',t];
+const GX=(t)=>['gx','Galaxyの場合',t];
+
+/* ===== 0 はじめに ===== */
+SL.push(`<div class="slide title"><div class="rib">はじめての方も もう一度学びたい方も！</div><h1>スマホの使い方<br><span>知りたい講座</span></h1><div class="grp">基本操作グループ｜iPhone編</div><p>～もっと便利に、もっと楽しく～</p></div>`);
+info("今日の内容","今日覚えること",["① ライトをつける","② 文字を大きくする","③ 音を消す・電源を入れ直す","④ 画面を写真に残す（スクリーンショット）","⑤ もしものときの「緊急SOS」（設定も）"]);
+info("はじめに","自分のスマホはどちら？",null,`<div class="cards"><div class="card" style="border-color:#185FA5"><h3 style="color:#185FA5">iPhone（アイフォーン）</h3><p>裏側にりんごのマーク<br>以降は<b style="color:#185FA5">青いページ</b>を見ます</p></div><div class="card" style="border-color:#3B6D11"><h3 style="color:#3B6D11">Android（アンドロイド）</h3><p>AQUOS・Pixel・Galaxy など<br>以降は<b style="color:#3B6D11">緑のページ</b>を見ます</p></div></div>`);
+info("はじめに","今日の進め方",["困ったときは、いつでも手を挙げてください","ボタンの場所は、使うときにその都度説明します","緊急SOSは本当に通報されるので、練習では押しません"]);
+
+
+/* ===== 4 ライト ===== */
+CUR=1;
+const S4="ライトをつける";
+/* iPhone ロック画面：左下の「フラッシュライト」ボタン。長押しで点灯（ボタンが白くなる）を模式的に表示 */
+function s4_lock(){let s=R(0,0,252,592,'#24344D',{rx:0});
+  s+=T(126,120,"月曜日 10月6日",18,{f:'#fff',a:'middle'})+T(126,200,"10:09",72,{f:'#fff',a:'middle',b:1});
+  s+=`<circle cx="52" cy="528" r="28" fill="#5a6a85"><animate attributeName="fill" values="#5a6a85;#5a6a85;#ffffff;#ffffff" keyTimes="0;0.55;0.6;1" calcMode="discrete" dur="3.5s" repeatCount="indefinite"/></circle><circle cx="200" cy="528" r="28" fill="#5a6a85"/>`;
+  s+=R(45,512,14,10,'#fff',{rx:2})+`<path d="M45 522 L59 522 L56 546 L48 546 Z" fill="#fff"/>`;
+  s+=`<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.55;0.6;1" calcMode="discrete" dur="3.5s" repeatCount="indefinite"/>`+R(45,512,14,10,'#24344D',{rx:2})+`<path d="M45 522 L59 522 L56 546 L48 546 Z" fill="#24344D"/></g>`;
+  s+=R(186,518,28,20,'#fff',{rx:4})+`<circle cx="200" cy="528" r="6" fill="#5a6a85"/>`;
+  s+=T(52,580,"フラッシュライト",12,{f:'#fff',a:'middle'})+T(200,580,"カメラ",13,{f:'#fff',a:'middle'});
+  return s;}
+/* iPhone コントロールセンター（iOS 26 実機に合わせた模式図）：最下段の左端が「フラッシュライト」 */
+const S4_CC=[["機内モード・Wi‑Fi|Bluetoothなど",14,70,110,110],["再生中",132,70,110,110],["画面の向き",14,188,52,52],["画面ミラー",72,188,52,52],["明るさ",132,188,52,110],["音量",190,188,52,110],["集中モード",14,246,110,52],
+  ["ライト",14,316,52,52],["計算機",72,316,52,52],["カメラ",132,316,52,52],["コード|スキャナー",190,316,52,52]];
+function s4_cc(){let s=R(0,0,252,592,'#2E3440',{rx:0})+status('#fff'),tap=null;
+  s+=`<circle cx="30" cy="48" r="12" fill="#4C566A"/>`+T(30,54,"＋",15,{f:'#fff',a:'middle'});
+  s+=`<circle cx="222" cy="48" r="12" fill="#4C566A"/><path d="M216.5 44.5 A7 7 0 1 0 227.5 44.5" fill="none" stroke="#fff" stroke-width="2"/><line x1="222" y1="40" x2="222" y2="48" stroke="#fff" stroke-width="2"/>`;
+  S4_CC.forEach(t=>{let h=t[0]=="ライト",sq=t[3]==52&&t[4]==52;s+=R(t[1],t[2],t[3],t[4],h?'#fff':'#4C566A',{rx:sq?26:18});
+    if(h){let cx=t[1]+t[3]/2,cy=t[2]+t[4]/2;s+=R(cx-7,cy-16,14,9,'#222',{rx:2})+`<path d="M${cx-7} ${cy-7} L${cx+7} ${cy-7} L${cx+4} ${cy+16} L${cx-4} ${cy+16} Z" fill="#222"/>`;
+      s+=T(t[1],t[2]+t[4]+20,"フラッシュライト",13,{f:'#fff',b:1});tap={x:cx,y:cy};}
+    else{const L=t[0].split('|'),fs=t[3]>60?12:(L.length>1||t[0].length>4?9:12),cy=t[2]+t[4]/2+4-(L.length-1)*fs*0.6;
+      L.forEach((l,m)=>{s+=T(t[1]+t[3]/2,cy+m*fs*1.2,l,fs,{f:'#fff',a:'middle'});});}});
+  return {svg:s,tap};}
+scene("🔦","夜道や停電で、足元を照らしたい","スマホの裏側のライトが懐中電灯になります","④ ライト");
+step('i',S4,"手順 1 / 1","ロック画面の左下、<em>フラッシュライトのマーク</em>を長押しします",s4_lock(),{t:'tap',x:52,y:528,hold:1},"ブルッと震えたら点灯です。消すときも長押しします",[OLD("このマークはありません。次のコントロールセンター（画面の下から上へなぞる）でつけます"),['old','マークが見当たらないときは','次のコントロールセンターからつけます']]);
+C=s4_cc();
+step('i',S4,"その他の方法","画面の<em>右上から下へ</em>なぞり、いちばん下の段の左端にある<em>フラッシュライトのマーク</em>をタップします",C.svg,{t:'tap',...C.tap},"もう一度タップすると消えます。「Siri（シリ）、フラッシュライトをオン」と声で頼むこともできます");
+step('a',S4,"手順 1 / 2","画面の<em>上から下へ</em>なぞります",qs().svg,{t:'swipe',x1:126,y1:6,x2:126,y2:300,n:1},"ボタンの一覧が出てきます。「ライト」が見つからないときは、もう一度下へなぞります",[GX("画面の<b style=\"display:inline;font-size:inherit\">右上</b>から下へなぞります（古い機種は上から2回なぞります）")]);
+Q=qs("ライト");
+step('a',S4,"手順 2 / 2","<em>「ライト」</em>をタップします",Q.svg,{t:'tap',...Q.tap},"もう一度タップすると消えます",[GX("名前は同じ「ライト」です")]);
+info("ライトをつける（Android）","その他の方法",["声で頼む：「OK Google、ライトをつけて」（消すときは「ライトを消して」）","Pixel：スマホの裏側を2回トントンとたたいてつける「クイックタップ」"],`<p style="font-size:34px;line-height:1.5;margin-left:110px;color:#444">設定 →「システム」→「ジェスチャー」→「クイックタップでアクションを開始」で「ライトを切り替える」を選びます</p>`);
+practice([
+  {t:"ライトをつける",i:"ロック画面の左下のフラッシュライトを長押し（ブルッとしたら点灯）",a:"画面の上から下へなぞる →「ライト」をタップ",n:"見つからないときは、もう一度下へなぞる"},
+  {t:"ライトを消す",i:"同じマークをもう一度長押し（右上から下へなぞってタップでも可）",a:"もう一度「ライト」をタップ",n:"声でも消せます（「Siri、フラッシュライトをオフ」「OK Google、ライトを消して」）"}
+]);
+
+/* ===== 1 文字サイズ ===== */
+CUR=2;
+const S1="文字を大きくする";
+/* 検索ボタンの模式図（iPhone：ホーム画面の下の「検索」） */
+function s1_homeSearch(){let s=home('i');
+  s+=R(86,520,80,34,'rgba(255,255,255,0.85)',{rx:17})+T(126,543,"🔍 検索",15,{a:'middle',b:1});
+  return {svg:s,tap:{x:126,y:537}};}
+/* iPhone 検索画面（iOS 26 実機：上にトップヒット、検索欄は下・キーボードのすぐ上） */
+function s1_findI(q){let s=R(0,0,252,592,'#E4E6EC',{rx:0})+status();
+  s+=T(16,62,"トップヒット",13,{f:'#555',b:1});
+  s+=R(10,70,232,96,'#fff',{rx:16})+R(26,80,52,52,'#888780',{rx:12});
+  s+=`<circle cx="52" cy="106" r="14" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="5 3"/>`+T(52,154,"設定",15,{a:'middle',b:1});
+  s+=T(16,192,"提案",13,{f:'#555',b:1});
+  ["せっ…","セットローション"].forEach((t,k)=>{s+=T(24,222+k*34,"🧭 "+t,14,{f:'#666'})});
+  s+=R(10,300,232,40,'#fff',{rx:20,s:OR,sw:3})+T(24,327,"🔍 "+q,18,{b:1});
+  /* キーボード（変換候補はキーボードの上の列） */
+  s+=R(0,350,252,242,'#D1D4DA',{rx:0})+R(0,350,252,36,'#E9EAEE',{rx:0});
+  s+=T(14,374,"設定",15,{b:1})+T(66,374,"セット",14,{f:'#666'})+T(124,374,"せっかく",14,{f:'#666'});
+  for(let r=0;r<4;r++)for(let c=0;c<5;c++)s+=R(8+c*48,396+r*44,42,38,'#fff',{rx:6});
+  return {svg:s,tap:{x:52,y:106}};}
+/* 「画面表示とテキストサイズ」の模式図（項目は実機どおり） */
+function s1_dispText(){let s=R(0,0,252,592,'#F2F2F7',{rx:0})+status();
+  s+=T(14,74,"＜",22,{f:'#185FA5'})+T(136,74,"画面表示とテキストサイズ",16,{a:'middle',b:1});
+  s+=R(10,100,232,4*58,'#fff',{rx:14});
+  ["文字を太くする","さらに大きな文字","枠線を表示","オン/オフラベル"].forEach((t,k)=>{let y=100+k*58;
+    s+=T(24,y+37,t,17,{b:k==1});
+    if(k==1) s+=T(228,y+37,"オフ ›",16,{f:'#888',a:'end'});
+    else s+=R(184,y+16,44,26,'#ddd',{rx:13})+`<circle cx="198" cy="${y+29}" r="11" fill="#fff"/>`;
+    if(k<3) s+=`<line x1="20" x2="232" y1="${y+58}" y2="${y+58}" stroke="#ddd"/>`;});
+  ["透明度を下げる","コントラストを上げる"].forEach((t,k)=>{let y=350+k*70;
+    s+=R(10,y,232,56,'#fff',{rx:14})+T(24,y+35,t,15)+R(184,y+15,44,26,'#ddd',{rx:13})+`<circle cx="198" cy="${y+28}" r="11" fill="#fff"/>`;});
+  return {svg:s,tap:{x:126,y:187}};}
+/* 「文字を拡大」の模式図：上にスイッチ、下の方に「あ ― あ」のスライダー */
+function s1_zoomI(){let s=R(0,0,252,592,'#F2F2F7',{rx:0})+status()+T(14,74,"＜",22,{f:'#185FA5'})+T(126,74,"文字を拡大",20,{a:'middle',b:1});
+  s+=R(10,100,232,52,'#fff',{rx:14})+T(24,133,"さらに大きな文字",16)+R(184,113,44,26,'#ddd',{rx:13})+`<circle cx="198" cy="126" r="11" fill="#fff"/>`;
+  s+=`<text x="126" y="300" text-anchor="middle" font-family="Meiryo" font-weight="bold" fill="#222" font-size="20">文字の大きさ<animate attributeName="font-size" values="20;20;36;36;20" keyTimes="0;0.15;0.6;0.9;1" dur="4s" repeatCount="indefinite"/></text>`;
+  s+=R(10,470,232,90,'#fff',{rx:14})+T(28,525,"あ",18)+T(224,530,"あ",34,{a:'end'});
+  s+=`<line x1="56" x2="196" y1="516" y2="516" stroke="#bbb" stroke-width="6" stroke-linecap="round"/>`;
+  s+=`<circle cx="80" cy="516" r="14" fill="#fff" stroke="#888" stroke-width="2"><animate attributeName="cx" values="80;80;180;180;80" keyTimes="0;0.15;0.6;0.9;1" dur="4s" repeatCount="indefinite"/></circle>`;
+  return s;}
+/* 「画面表示と明るさ」の模式図（いちばん下にアクセシビリティ設定への案内） */
+function s1_dispBright(){let s=R(0,0,252,592,'#F2F2F7',{rx:0})+status()+T(14,74,"＜",22,{f:'#185FA5'})+T(130,74,"画面表示と明るさ",19,{a:'middle',b:1});
+  s+=T(20,118,"明るさ",13,{f:'#666'})+R(10,126,232,52,'#fff',{rx:14})+`<line x1="34" x2="218" y1="152" y2="152" stroke="#bbb" stroke-width="6" stroke-linecap="round"/><circle cx="150" cy="152" r="12" fill="#fff" stroke="#888" stroke-width="2"/>`;
+  ["True Tone","Night Shift","自動ロック","手前に傾けてスリープ解除"].forEach((t,k)=>{let y=196+k*52;
+    s+=R(10,y,232,44,'#fff',{rx:12})+T(24,y+29,t,t.length>8?14:16);});
+  s+=T(126,432,"“アクセシビリティ設定”で",14,{f:'#185FA5',a:'middle',b:1})+T(126,454,"さらに表示…",14,{f:'#185FA5',a:'middle',b:1});
+  return {svg:s,tap:{x:126,y:440}};}
+function s1_find(os,q){let bg=os=='i'?'#F2F2F7':'#EEF2EA',s=R(0,0,252,592,bg,{rx:0})+status();
+  s+=R(12,50,228,40,'#fff',{rx:20,s:OR,sw:3})+T(26,77,"🔍 "+q,18,{b:1});
+  s+=T(20,124,"アプリ",14,{f:'#666',b:1});
+  s+=R(10,134,232,74,'#fff',{rx:14})+R(24,147,48,48,'#888780',{rx:12});
+  s+=`<circle cx="48" cy="171" r="13" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="5 3"/>`+T(86,178,"設定",22,{b:1});
+  /* キーボードの変換候補 */
+  s+=R(0,380,252,212,'#D1D4DA',{rx:0})+R(0,380,252,40,'#E9EAEE',{rx:0});
+  s+=R(8,385,60,30,'#fff',{rx:8,s:OR,sw:2})+T(38,406,"設定",16,{a:'middle',b:1})+T(80,406,"説定",14,{f:'#666'})+T(130,406,"節帝",14,{f:'#666'});
+  for(let r=0;r<4;r++)for(let c=0;c<5;c++)s+=R(8+c*48,430+r*40,42,34,'#fff',{rx:6});
+  return {svg:s,tap:{x:126,y:171}};}
+
+/* ===== s2_: つまみ・指の赤丸・文字の大きさを同じ animate（values/keyTimes/dur）で動かす ===== */
+const S2_KT="0;0.15;0.6;0.9;1",S2_DUR="4s";
+function s2_anim(attr,vals){return `<animate attributeName="${attr}" values="${vals}" keyTimes="${S2_KT}" dur="${S2_DUR}" repeatCount="indefinite"/>`}
+function s2_bigText(y){return `<text x="126" y="${y}" text-anchor="middle" font-family="Meiryo" font-weight="bold" fill="#222" font-size="20">文字の大きさ${s2_anim('font-size','20;20;36;36;20')}</text>`}
+function s2_knob(y){let s=`<line x1="56" x2="196" y1="${y}" y2="${y}" stroke="#bbb" stroke-width="6" stroke-linecap="round"/>`;
+  s+=`<line x1="80" y1="${y}" x2="180" y2="${y}" stroke="${OR}" stroke-width="4" stroke-dasharray="8 8" opacity="0.6"/>`;
+  s+=`<circle cx="80" cy="${y}" r="14" fill="#fff" stroke="#888" stroke-width="2">${s2_anim('cx','80;80;180;180;80')}</circle>`;
+  /* 指の赤丸：つまみと同じ cx の動き。戻るとき（0.9〜1）は指を離して消す */
+  s+=`<circle cx="80" cy="${y}" r="18" fill="${OR}" opacity="0.85">${s2_anim('cx','80;80;180;180;80')}${s2_anim('opacity','0.85;0.85;0.85;0;0')}</circle>`;
+  return s;}
+function s2_zoomI(){let s=R(0,0,252,592,'#F2F2F7',{rx:0})+status()+T(14,74,"＜",22,{f:'#185FA5'})+T(126,74,"文字を拡大",20,{a:'middle',b:1});
+  s+=R(10,100,232,52,'#fff',{rx:14})+T(24,133,"さらに大きな文字",16)+R(184,113,44,26,'#ddd',{rx:13})+`<circle cx="198" cy="126" r="11" fill="#fff"/>`;
+  s+=s2_bigText(300);
+  s+=R(10,470,232,90,'#fff',{rx:14})+T(28,525,"あ",18)+T(224,530,"あ",34,{a:'end'})+s2_knob(516);
+  return s;}
+function s2_sliderA(label){let s=R(0,0,252,592,'#F2F2F7',{rx:0})+status()+T(14,74,"＜",22,{f:'#185FA5'})+T(126,76,label,22,{a:'middle',b:1});
+  s+=R(10,110,232,240,'#fff',{rx:14})+s2_bigText(250);
+  s+=R(10,400,232,90,'#fff',{rx:14})+T(28,455,"あ",18)+T(224,460,"あ",34,{a:'end'})+s2_knob(446);
+  return s;}
+/* ===== s2_: iPhone 検索（ホーム画面の真ん中を下へなぞる。iOS 26 実機 に合わせた模式図） ===== */
+function s2_homeSwipeI(){let s=home('i');
+  s+=R(86,520,80,34,'rgba(255,255,255,0.85)',{rx:17})+T(126,543,"🔍 検索",15,{a:'middle',b:1});
+  s+=R(0,0,252,42,'rgba(226,75,74,0.18)',{rx:0})+T(240,36,"上の端は×",12,{f:'#A32D2D',a:'end',b:1});
+  return s;}
+function s2_gear(x,y,sz){let c=sz/2;return R(x,y,sz,sz,'#888780',{rx:sz/4})+`<circle cx="${x+c}" cy="${y+c}" r="${sz*0.27}" fill="none" stroke="#fff" stroke-width="${sz*0.1}" stroke-dasharray="5 3"/>`}
+function s2_kbd(cands){let s=R(0,350,252,242,'#2B2E35',{rx:0});
+  if(cands){s+=cands.map((t,k)=>T(14+k*64,374,t,15,{f:k?'#ccc':'#fff',b:!k})).join('');}
+  const K=[["→","あ","か","さ","⌫"],["↺","た","な","は",cands?"次候補":"空白"],["ABC","ま","や","ら",cands?"確定":"🔍"],["☺","^^","わ","、。?!",""]];
+  K.forEach((row,r)=>row.forEach((t,c)=>{if(r==3&&c==4)return;let h=(c==4&&r==2)?82:38;
+    s+=R(8+c*48,390+r*44,42,h,'#4A4E57',{rx:6})+T(29+c*48,(c==4&&r==2)?528:415+r*44,t,t.length>2?10:15,{f:'#fff',a:'middle'});}));
+  return s;}
+function s2_searchI(q){let s=R(0,0,252,592,'#4A5263',{rx:0})+status('#fff');let tap;
+  if(!q){s+=T(16,62,"Siriからの提案",13,{f:'#E6E8EE',b:1})+R(10,70,232,170,'rgba(255,255,255,0.18)',{rx:16});
+    [["設定"],["写真","#EF9F27"],["LINE","#06C755"],["地図","#97C459"],["カメラ","#5F5E5A"],["メモ","#FAC775"],["時計","#2C2C2A"],["天気","#85B7EB"]].forEach((a,k)=>{
+      let x=20+(k%4)*56,y=80+Math.floor(k/4)*80;
+      s+=a[0]=="設定"?s2_gear(x,y,44)+R(x-4,y-4,52,52,'none',{rx:14,s:OR,sw:3}):R(x,y,44,44,a[1],{rx:11});
+      s+=T(x+22,y+60,a[0],11,{f:'#fff',a:'middle',b:a[0]=="設定"});});
+    s+=R(10,300,232,40,'rgba(255,255,255,0.25)',{rx:20,s:OR,sw:3})+T(24,327,"🔍 検索",18,{f:'#D8DBE2'})+T(232,327,"🎤",15,{a:'end'});
+    tap={x:126,y:320};
+    s+=s2_kbd(null);}
+  else{s+=T(16,62,"トップヒット",13,{f:'#E6E8EE',b:1})+R(10,70,232,96,'rgba(255,255,255,0.18)',{rx:16});
+    s+=s2_gear(26,80,52)+T(52,156,"設定",15,{f:'#fff',a:'middle',b:1});
+    s+=T(16,190,"提案",13,{f:'#E6E8EE',b:1});
+    ["せってい","セットローション"].forEach((t,k)=>{s+=T(24,220+k*32,"🧭 "+t,14,{f:'#D8DBE2'})});
+    s+=R(10,300,232,40,'rgba(255,255,255,0.25)',{rx:20,s:OR,sw:3})+T(24,327,"🔍 "+q,18,{f:'#fff',b:1})+T(232,327,"⊗",16,{f:'#fff',a:'end'});
+    tap={x:52,y:106};
+    s+=s2_kbd(["設定","セット","せっかく"]);}
+  return {svg:s,tap};}
+
+scene("👓","字が小さくて読みにくい…","スマホの文字は、自分で大きくできます","① 文字を大きくする");
+/* ---------- iPhone（iOS 26 実機で確認） ---------- */
+step('i',S1,"手順 1 / 5","ホーム画面の<em>「設定」</em>をタップします",home('i'),{t:'tap',...HOME_SET},"歯車（はぐるま）の絵が目印です");
+step('i',S1,"設定が見つからないとき 1 / 3","ホーム画面の<em>真ん中</em>あたりを<br><em>下へ</em>なぞります",s2_homeSwipeI(),{t:'swipe',x1:126,y1:230,x2:126,y2:410},"画面の<b>上の端</b>からなぞると別の画面が出ます。<br>かならず<b>真ん中から</b>なぞります",[['old','ほかの出し方','ホーム画面の下の「🔍 検索」をタップしても同じ画面が出ます。いちばん右のページ（アプリライブラリ）の上の検索欄でも探せます']]);
+var F=s2_searchI("");
+step('i',S1,"設定が見つからないとき 2 / 3","下の検索の欄に<br><em>「せってい」</em>と入れます",F.svg,{t:'tap',...F.tap},"検索の欄は画面の<b>下</b>、キーボードのすぐ上にあります",[['gx','近道','上の「Siriからの提案」の中に「設定」があれば、そのままタップしてもOK']]);
+F=s2_searchI("せってい");
+step('i',S1,"設定が見つからないとき 3 / 3","いちばん上の<em>「設定」</em>を<br>タップします",F.svg,{t:'tap',...F.tap},"「トップヒット」に「設定」が出ます。<br>ひらがなのままでOK。変換しなくてよいです");
+var L=list("設定",["一般","アクセシビリティ","アクションボタン","カメラ","コントロールセンター"],{search:1,hi:1});
+step('i',S1,"手順 2 / 5","<em>「アクセシビリティ」</em><br>をタップします",L.svg,{t:'tap',...L.tap},"見つからないときは、画面を上下になぞって探します");
+L=list("アクセシビリティ",["VoiceOver","ズーム","画面表示とテキストサイズ","動作"],{back:1,hi:2});
+step('i',S1,"手順 3 / 5","<em>「画面表示とテキストサイズ」</em>をタップします",L.svg,{t:'tap',...L.tap});
+step('i',S1,"手順 4 / 5","<em>「さらに大きな文字」</em><br>をタップします",s1_dispText().svg,{t:'tap',x:126,y:187},"右に「オフ」と出ていても、そのままタップします");
+step('i',S1,"手順 5 / 5","下の丸いつまみを<em>右へ</em>動かします",s2_zoomI(),{},"画面の名前は「文字を拡大」です。<br>右へ動かすほど文字が大きくなります。ちょうどよい大きさで指を離せば完了です",[['old','もっと大きくしたいとき','上の「さらに大きな文字」をオンにすると、さらに大きくできます']]);
+step('i',S1,"その他の方法","<em>「画面表示と明るさ」</em>からも行けます",s1_dispBright().svg,{t:'tap',x:126,y:440},"設定 →「画面表示と明るさ」→ いちばん下の「“アクセシビリティ設定”でさらに表示…」で同じ画面に行けます。<br>設定の上の<em>検索</em>に「文字」と入れても探せます");
+/* ---------- Android（AQUOS・Pixel） ---------- */
+step('a',S1,"手順 1 / 4","ホーム画面の<em>「設定」</em>をタップします",home('a'),{t:'tap',...HOME_SET},"歯車（はぐるま）の絵が目印です");
+step('a',S1,"設定が見つからないとき 1 / 2","画面を<em>下から上へ</em>なぞります",home('a'),{t:'swipe',x1:126,y1:560,x2:126,y2:300},"アプリの一覧が出てきます。<br>一覧のいちばん上に検索の欄があります",[GX("検索の欄が一覧の下にある機種もあります")]);
+F=s1_find('a',"せってい");
+step('a',S1,"設定が見つからないとき 2 / 2","出てきた<em>「設定」</em>を<br>タップします",F.svg,{t:'tap',...F.tap},"検索の欄に「設定」と入れます。<br>ひらがなで<em>「せってい」</em>と入れても、キーボードの上に「設定」の候補が出ます");
+L=list("設定",["アプリ","通知","バッテリー","ストレージ","ディスプレイとタップ"],{search:1,hi:4});
+step('a',S1,"手順 2 / 4","<em>「ディスプレイとタップ」</em><br>をタップします",L.svg,{t:'tap',...L.tap},"見つからないときは、画面を上下になぞって探します",[['old','AQUOS・Galaxyの場合','名前は「ディスプレイ」です']]);
+L=list("ディスプレイとタップ",["明るさ","ダークモード","表示サイズとテキスト","画面消灯"],{hi:2});
+step('a',S1,"手順 3 / 4","<em>「表示サイズとテキスト」</em><br>をタップします",L.svg,{t:'tap',...L.tap},null,[GX("「文字サイズとフォントスタイル」をタップします")]);
+step('a',S1,"手順 4 / 4","「フォントサイズ」の丸いつまみを<em>右へ</em>動かします",s2_sliderA("フォントサイズ"),{},"右へ動かすほど文字が大きくなります。<br>ちょうどよい大きさで指を離せば完了です",[GX("つまみの名前は「文字サイズ」です")]);
+L=list("設定",["フォントサイズ","表示サイズとテキスト"],{search:1,q:"フォント",hi:0});
+step('a',S1,"その他の方法","設定の上の<em>検索</em>に「フォント」と入れても探せます",L.svg,{t:'tap',...L.tap},"メニューの名前が見つからないときに便利です。<br>どの機種でも使えます");
+practice([
+  {t:"設定を開く",i:"ホーム画面の真ん中を下へなぞる →「せってい」と入力 → 設定",a:"下から上へなぞる → 上の検索欄に「せってい」→ 設定"},
+  {t:"文字の大きさの画面を出す",i:"アクセシビリティ → 画面表示とテキストサイズ → さらに大きな文字",a:"ディスプレイとタップ → 表示サイズとテキスト",n:"Galaxy：ディスプレイ → 文字サイズとフォントスタイル"},
+  {t:"つまみを右へ動かし、読みやすい大きさで止める",i:"下の「あ―あ」のつまみを右へ（もっと大きく：上のスイッチをオン）",a:"「フォントサイズ」のつまみを右へ（Galaxyは「文字サイズ」）"}
+]);
+
+/* ===== 3 マナー・サイレント・電源 ===== */
+CUR=3;
+const S3="音を消す";
+const S3_SW=(t)=>['old','スイッチのあるiPhone（15・15 Plus 以前）の場合',t];
+/* iOS 26 実機に合わせたコントロールセンター模式図 */
+function s3_cc(hi){let s=R(0,0,252,592,'#2E3440',{rx:0}),tap=null,W='#fff',G='#4C566A';
+  const ci=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+  s+=ci(34,26,11,G)+T(34,32,"＋",15,{f:W,a:'middle',b:1});
+  s+=ci(218,26,11,G)+`<path d="M213.5 21.5 A6.5 6.5 0 1 0 222.5 21.5" fill="none" stroke="#fff" stroke-width="2"/><line x1="218" y1="18" x2="218" y2="26" stroke="#fff" stroke-width="2"/>`;
+  s+=R(24,82,98,98,'#3F4758',{rx:22});
+  [["✈",51,109,'#6B7385'],["((·))",95,109,'#378ADD'],["Wi‑Fi",51,153,'#378ADD'],["BT",95,153,'#378ADD']].forEach(p=>{s+=ci(p[1],p[2],18,p[3])+T(p[1],p[2]+5,p[0],p[0].length>2?10:14,{f:W,a:'middle',b:1})});
+  s+=R(132,82,96,98,'#3F4758',{rx:22})+R(142,92,32,30,'#D85A30',{rx:6})+T(144,142,"再生中",13,{f:W,b:1})+T(180,168,"◀◀  ▶  ▶▶",12,{f:W,a:'middle'});
+  s+=ci(46,213,21,G)+T(46,218,"向き",12,{f:W,a:'middle'})+ci(99,213,21,G)+T(99,218,"ミラー",11,{f:W,a:'middle'});
+  let h=hi=="集中モード";s+=R(24,245,98,44,h?'#fff':G,{rx:22})+ci(46,267,16,h?'#E6E4F7':'#fff')+T(46,273,"🛏",15,{a:'middle'})+T(68,273,"睡眠 ⇕",14,{f:h?'#222':W,b:1});
+  if(h)tap={x:46,y:267};
+  s+=R(132,192,42,97,G,{rx:21})+R(132,262,42,27,'#fff',{rx:0})+T(153,280,"☀",14,{f:'#EF9F27',a:'middle'});
+  s+=R(186,192,42,97,G,{rx:21})+R(186,258,42,31,'#fff',{rx:0})+T(207,280,"🔈",13,{a:'middle'});
+  s+=R(132,192,42,97,'none',{rx:21,s:'#2E3440',sw:3})+R(186,192,42,97,'none',{rx:21,s:'#2E3440',sw:3});
+  [["ライト",46],["計算機",99],["カメラ",153],["コード",207]].forEach(p=>{s+=ci(p[1],322,21,G)+T(p[1],326,p[0],10,{f:W,a:'middle'})});
+  return {svg:s,tap};}
+/* iOS 26 実機の並び順の集中モード一覧 */
+function s3_focus(){let s=R(0,0,252,592,'#1E2129',{rx:0});
+  [["🌙","おやすみモード","通知をすべて通知しない"],["🛏","睡眠"],["✺","さまたげ低減"],["🚗","運転"],["👤","パーソナル"],["💼","仕事"]].forEach((p,k)=>{let y=60+k*62,h=!k;
+    s+=R(20,y,212,52,h?'#fff':'#4C566A',{rx:26})+T(44,y+33,p[0],17,{a:'middle',f:h?'#222':'#fff'});
+    s+=T(130,y+(p[2]?24:32),p[1],17,{f:h?'#222':'#fff',a:'middle',b:h});if(p[2])s+=T(130,y+42,p[2],10,{f:'#666',a:'middle'});
+    s+=T(214,y+31,"…",13,{f:h?'#999':'#ccc',a:'middle'});});
+  s+=`<circle cx="126" cy="470" r="18" fill="#4C566A"/>`+T(126,477,"＋",18,{f:'#fff',a:'middle'})+T(126,510,"新規集中モード",13,{f:'#fff',a:'middle'});
+  return {svg:s,tap:{x:126,y:86}};}
+/* 消音モードの吹き出し（2行・赤いベルに斜線） */
+function s3_toast(base){return base+R(46,34,160,54,'#2b2b2e',{rx:27})+`<g transform="translate(78,61)"><path d="M-8 6 Q-8 -10 0 -10 Q8 -10 8 6 L10 9 L-10 9 Z" fill="#E24B4A"/><circle cx="0" cy="12" r="3" fill="#E24B4A"/><line x1="-11" y1="-11" x2="11" y2="13" stroke="#2b2b2e" stroke-width="5"/><line x1="-11" y1="-11" x2="11" y2="13" stroke="#E24B4A" stroke-width="2"/></g>`
+  +T(140,57,"消音モード",15,{f:'#fff',a:'middle',b:1})+T(140,78,"オン",13,{f:'#aaa',a:'middle'});}
+/* Pixel（Android 15 QPR2以降）の「モード」タイル：左側のマーク＋名前。hi=="モード"で左のマークをタップ */
+function s3_qs(hi){const k=QS_TILES.indexOf("サイレントモード");if(k<0)return qs(hi);
+  const h=hi=="モード";QS_TILES[k]="";const r=qs(h?"":hi);QS_TILES[k]="サイレントモード";
+  const x=14+(k%2)*116,y=100+Math.floor(k/2)*70,cx=x+24,cy=y+29;
+  r.svg+=`<circle cx="${cx}" cy="${cy}" r="14" fill="${h?'#fff':'#3B6D11'}"/><line x1="${cx-7}" y1="${cy}" x2="${cx+7}" y2="${cy}" stroke="${h?'#3B6D11':'#fff'}" stroke-width="3" stroke-linecap="round"/>`
+    +T(x+74,y+35,"モード",15,{f:h?'#fff':'#173404',a:'middle',b:h});
+  if(h)r.tap={x:cx,y:cy};return r;}
+function s3_ring(){let s=volA().svg;s+=R(56,60,188,96,'#fff',{rx:22});
+  s+=R(56,150,188,22,'#fff',{rx:0})+R(56,140,188,36,'#fff',{rx:22});
+  [["🔔",["着信音"],92],["📳",["バイブ","レーション"],150],["🔕",["ミュート"],208]].forEach((p,k)=>{let h=k==1;s+=`<circle cx="${p[2]}" cy="94" r="22" fill="${h?'#639922':'#E6EFE0'}"/>`+T(p[2],101,p[0],18,{a:'middle'});p[1].forEach((l,j)=>{s+=T(p[2],140+j*16,l,13,{a:'middle',b:h})})});
+  return {svg:s,tap:{x:150,y:94}};}
+scene("🏥","病院や会合で、スマホが鳴ったら困る","音を消す方法は2つあります","③ 音を消す・電源を切る");
+info("音を消す","「マナーモード」と「サイレントモード」の違い",null,`<div class="cards"><div class="card" style="border-color:#BA7517"><h3 style="color:#854F0B">マナーモード</h3><p>着信の<b>音だけ</b>消えます<br>ブルブル（振動）はします<br>→ 病院・会合・電車で<br><small>iPhoneでは「消音モード」と呼びます</small></p></div><div class="card" style="border-color:#534AB7"><h3 style="color:#3C3489">サイレントモード</h3><p>音も振動も止めて<br>通知そのものを<b>静かに</b>します<br>→ 寝るとき・会議中に<br><small>iPhoneでは「おやすみモード」です</small></p></div></div>`);
+step('i',S3,"マナーモード 1 / 2","左側のいちばん上、<em>アクションボタン</em>を長押しします",home('i'),{t:'btn',ids:['act'],mode:'long'},"ブルッと震えるまで押し続けます。iPhoneでは「消音モード」という名前です",[S3_SW("左側の小さなスイッチを画面の反対側（背面側）へ倒します。オレンジ色が見えれば音が消えています。ホームボタンのある機種も同じです")]);
+step('i',S3,"マナーモード 2 / 2","画面の上に<em>「消音モード オン」</em>と出たら完了です",s3_toast(home('i')),{},"ベルに斜線のマークが出ます。元に戻すときは、もう一度アクションボタンを長押しします（「消音モード オフ」と出ます）");
+step('a',S3,"マナーモード 1 / 3","右側の<em>音量ボタン</em>をどちらか1回押します",home('a'),{t:'btn',ids:['up'],mode:'short'},"画面に音量のつまみが出てきます");
+var V=volA();
+step('a',S3,"マナーモード 2 / 3","音量のつまみの<em>いちばん上の丸いマーク</em>（ベルのマーク）をタップします",V.svg,{t:'tap',...V.tap},"「着信音」「バイブレーション」「ミュート」の3つが出てきます。今の状態によっては、ベル以外のマークになっています",[GX("音量を一番下まで下げるとバイブになります。表示は「サウンド／バイブ／サイレント」です")]);
+var V2=s3_ring();
+step('a',S3,"マナーモード 3 / 3","<em>「バイブレーション」</em>（ブルブルのマーク）をタップします",V2.svg,{t:'tap',...V2.tap},"「ミュート」を選ぶと振動もしなくなります。元に戻すときは「着信音」をタップします",[['old','AQUOSの場合','「マナーOFF」「バイブ」「ミュート」と表示されます']]);
+var C=s3_cc("集中モード");
+step('i',S3,"サイレントモード 1 / 2","画面の<em>右上から下へ</em>なぞり、<em>月やベッドのマークの横長のボタン</em>をタップします",C.svg,{t:'tap',...C.tap},"ボタンには「集中モード」や「睡眠」など、今のモード名が出ます",[OLD("画面の下から上へなぞると出てきます")]);
+var F=s3_focus();
+step('i',S3,"サイレントモード 2 / 2","いちばん上の<em>「おやすみモード」</em>（月のマーク）をタップします",F.svg,{t:'tap',...F.tap},"元に戻すときは、もう一度「おやすみモード」をタップします");
+step('a',S3,"サイレントモード 1 / 2","画面の<em>上から下へ2回</em>なぞります",s3_qs().svg,{t:'swipe',x1:126,y1:6,x2:126,y2:300,n:2},"「クイック設定」というボタンの一覧が出てきます",[GX("画面の右上から下へなぞります（左上からだと通知が出ます）")]);
+var Q=s3_qs("モード");
+step('a',S3,"サイレントモード 2 / 2","<em>「モード」</em>のボタンの<em>左側のマーク</em>をタップします",Q.svg,{t:'tap',...Q.tap},"「サイレント モード」という名前のこともあります",[['old','AQUOSの場合','初めはボタンがありません。設定 →「音とバイブレーション」→「サイレント モード」でオン'],GX("「通知をミュート」のボタンです（右上から下へなぞる）。Galaxyの「サイレント」は音の切り替え（マナーの仲間）で別物です")]);
+const S3b="再起動";
+scene("🔄","スマホの調子が悪いときは","「再起動」（電源を入れ直す）をしましょう","③ 音を消す・電源を切る");
+step('i',S3b,"電源の入れ直し","<em>サイドボタン＋音量</em>を長押し →<em>「スライドで電源オフ」</em>を右へ",powerI(),{t:'btn',ids:['side','up'],mode:'long'},"入れるときはサイドボタンを長押し（りんごのマークで離す）。右上から下へなぞり⏻でも出せます",[OLD("右側のボタンだけを長押しします")]);
+step('a',S3b,"電源の入れ直し 1 / 2","画面の<em>上から下へ2回</em>なぞります",s3_qs().svg,{t:'swipe',x1:126,y1:6,x2:126,y2:300,n:2},"「クイック設定」というボタンの一覧が出てきます",[GX("画面の右上から下へなぞります")]);
+var P=powerA("再起動");
+step('a',S3b,"電源の入れ直し 2 / 2","<em>電源のマーク</em>をタップ →<em>「再起動」</em>をタップします",P.svg,{t:'tap',...P.tap},"電源のマークの場所は機種によって違います（Pixel・AQUOSは下の方、Galaxyは右上）");
+info("再起動（Android）","その他の方法：ボタンで電源メニューを出す",["Pixel：電源ボタン ＋ 音量（上）を数秒長押し","AQUOS：電源ボタン ＋ 音量（上）を同時に押す（指紋センサーのボタンが電源です）","Galaxy：サイドボタン ＋ 音量（下）を3秒以上長押し","※ 電源ボタンだけを長押しすると、AIの「Gemini（ジェミニ）」が起動する機種があります"]);
+practice([
+  {t:"マナーモードにして、元に戻す",i:"左側のいちばん上のアクションボタンを長押し →「消音モード オン」",a:"音量ボタンを1回押す → いちばん上の丸いマーク →「バイブレーション」",n:"戻すときは同じ操作で「消音モード オフ」／「着信音」"},
+  {t:"サイレントモードにして、元に戻す",i:"右上から下へなぞる → 月やベッドの横長ボタン →「おやすみモード」",a:"上から下へ2回なぞる →「モード」の左側のマークをタップ",n:"戻すときは同じボタンをタップ（AQUOSは設定から、Galaxyは「通知をミュート」）"}]);
+
+/* ===== 2 スクリーンショット ===== */
+CUR=4;
+const S2="画面を写真に残す";
+/* 「撮った画面」ラベル（カメラの絵＋文字）。x,y=左上、down=下向きの吹き出し */
+function s4_label(x,y,down){let s=R(x,y,150,36,'#D85A30',{rx:18});
+  if(down) s+=`<path d="M${x+30} ${y+35} L${x+44} ${y+35} L${x+36} ${y+47} Z" fill="#D85A30"/>`;
+  s+=R(x+12,y+11,26,18,'#fff',{rx:4})+R(x+18,y+7,10,6,'#fff',{rx:2})+`<circle cx="${x+25}" cy="${y+20}" r="6" fill="#D85A30"/><circle cx="${x+25}" cy="${y+20}" r="3" fill="#fff"/>`;
+  return s+T(x+46,y+25,"撮った画面",17,{f:'#fff',b:1});}
+/* 左下の小さな画像：中に撮った画面（ホーム画面）の縮小版 */
+function s4_thumbSvg(os){const x=14,y=374,iw=84,ih=184,sc=ih/592,ox=x+6+(iw-252*sc)/2;
+  return s4_label(x,y-50,1)+R(x,y,iw+12,ih+12,'#fff',{rx:8,s:OR,sw:4})+R(x+6,y+6,iw,ih,os=='i'?'#DCE8F6':'#E6EFE0',{rx:3})+`<g transform="translate(${ox},${y+6}) scale(${sc.toFixed(4)})">${home(os)}</g>`;}
+function s4_thumb(os){return home(os)+s4_thumbSvg(os);}
+/* 撮影：白く光る → 左下に小さな画像 */
+function s4_shot(os){return home(os)+`<rect width="252" height="592" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.4;0.45;0.55;1" dur="3s" repeatCount="indefinite"/></rect>`+
+  `<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5;0.55;1" dur="3s" repeatCount="indefinite"/>${s4_thumbSvg(os)}</g>`;}
+/* iOS 26：撮影後に画面いっぱいに出るプレビュー（模式図） */
+function s2_preview(){let s=R(0,0,252,592,'#1C1C1E',{rx:0})+status('#fff');
+  s+=`<circle cx="30" cy="62" r="17" fill="#3A3A3C"/>`+T(30,69,"✕",17,{f:'#fff',a:'middle'});
+  s+=`<circle cx="222" cy="62" r="17" fill="#0A84FF"/>`+T(222,69,"✓",19,{f:'#fff',a:'middle',b:1});
+  s+=`<g transform="translate(36,96) scale(0.714)">${home('i')}</g>`+R(36,96,180,423,'none',{rx:4,s:'#fff',sw:2})+s4_label(51,474,0);
+  s+=`<circle cx="34" cy="546" r="16" fill="#3A3A3C"/>`+T(34,580,"質問",12,{f:'#fff',a:'middle'});
+  s+=R(92,532,48,28,'#3A3A3C',{rx:14})+T(116,551,"要約",12,{f:'#fff',a:'middle'});
+  s+=R(144,532,48,28,'#3A3A3C',{rx:14})+T(168,551,"読み上げ",10,{f:'#fff',a:'middle'});
+  s+=`<circle cx="218" cy="546" r="16" fill="#3A3A3C"/>`+T(218,580,"検索",12,{f:'#fff',a:'middle'});
+  return {svg:s,tap:{x:222,y:62}};}
+/* 右上のボタンを押したあとに出るメニュー（iOS 26 実機に合わせた模式図） */
+function s2_saveMenu(){let s=s2_preview().svg+R(0,0,252,592,'rgba(0,0,0,0.35)',{rx:0});
+  const it=[["“写真”に保存",0],["“ファイル”に保存",0],["クイックメモに保存",0],["コピーして削除",1],["1枚のスクリーン|ショットを削除",1]];
+  s+=R(64,34,182,256,'#48484A',{rx:22});
+  s+=R(70,40,170,42,'#6A7FA0',{rx:12});
+  let y=40;it.forEach((t,k)=>{const L=t[0].split('|'),h=L.length>1?58:42;
+    if(k==3){s+=`<line x1="78" x2="234" y1="${y+4}" y2="${y+4}" stroke="#888"/>`;y+=8;}
+    L.forEach((l,m)=>{s+=T(80,y+27+m*20,l,15,{f:t[1]?'#FF6B66':'#fff',b:!k});});
+    y+=h;});
+  return {svg:s,tap:{x:155,y:61}};}
+/* iPhone：光ったあと、画面いっぱいのプレビューが出る */
+function s2_shotI(){return home('i')+`<rect width="252" height="592" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.4;0.45;0.55;1" dur="3s" repeatCount="indefinite"/></rect>`+
+  `<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5;0.55;1" dur="3s" repeatCount="indefinite"/>${s2_preview().svg}</g>`;}
+
+scene("📸","この画面、あとで見返したい","今の画面をそのまま写真にできます（スクリーンショット）","② スクリーンショット");
+step('i',S2,"手順 1 / 3","右の<em>サイドボタン</em>と左の<em>音量（上）</em>を<em>同時に</em>押して、すぐ離します",s2_shotI(),{t:'btn',ids:['side','up'],mode:'short'},"画面が一瞬白く光ったら成功です",[OLD("ホームボタンと右側のボタンを同時に押します")]);
+var P2=s2_preview();
+step('i',S2,"手順 2 / 3","撮った画像が画面いっぱいに出ます。<em>右上のボタン（✓）</em>をタップします",P2.svg,{t:'tap',...P2.tap},"保存のしかたを選ぶメニューが出てきます",[['old','画面いっぱいに出ない場合','左下に小さな画像が出るだけなら、そのまま待てば「写真」アプリに保存されます']]);
+P2=s2_saveMenu();
+step('i',S2,"手順 3 / 3","いちばん上の<em>「“写真”に保存」</em>をタップします",P2.svg,{t:'tap',...P2.tap},"あとで<em>「写真」アプリ</em>で見られます。<em>赤い文字</em>（〇〇を削除）を選ぶと消えてしまうので注意");
+info("画面を写真に残す（iPhone）","その他の方法・便利な設定",["<b>背面タップ</b>：スマホの裏側を指で2回トントンとたたくだけで撮れます<br>設定 →「アクセシビリティ」→「タッチ」→「背面タップ」→「ダブルタップ」→「スクリーンショット」","<b>すぐ保存したい方</b>：設定 →「一般」→「画面の取り込み」→「フルスクリーンプレビュー」をオフ（左下の小さな画像だけになり、自動で保存されます）"]);
+step('a',S2,"手順 1 / 2","右側の<em>電源ボタン</em>と<em>音量（下）</em>を<em>同時に</em>押して、すぐ離します",s4_shot('a'),{t:'btn',ids:['pw','dn'],mode:'short'},"画面が一瞬光ったら成功です。長押しはしません",[['old','ボタンの位置について','Pixelは電源ボタンが上です。AQUOSやGalaxyは並びが違う機種があります。自分のスマホで確かめましょう']]);
+step('a',S2,"手順 2 / 2","左下に小さな画像が出ます。そのまま待てば<em>「フォト」アプリ</em>に保存されます",s4_thumb('a'),{},null,[GX("画面の下にメニューが出ます。そのまま待てば「ギャラリー」アプリに保存されます")]);
+info("画面を写真に残す（Android）","その他の方法",["<b>Pixel</b>：画面の下から上へなぞって指を止める → 撮りたいアプリの下の「スクリーンショット」をタップ","<b>AQUOS</b>「Clip Now」：画面の<b>左上か右上の角を長押し</b>し、ブルッと震えたら離す（設定 →「AQUOSトリック」でオン）","<b>Galaxy</b>「スワイプキャプチャ」：手のひらの横側で画面をなでる（設定 →「便利な機能」でオン）。A25など使えない機種あり"]);
+practice([
+ {t:"ボタンを同時に押して撮る",i:"右の<b>サイドボタン</b>＋左の<b>音量（上）</b>を同時に押し、すぐ離す",a:"右側の<b>電源ボタン</b>＋<b>音量（下）</b>を同時に押し、すぐ離す",n:"画面が一瞬光れば成功。長押しはしません"},
+ {t:"iPhoneは右上のボタン（✓）→「“写真”に保存」",i:"右上のボタン（✓）→ いちばん上の<b>「“写真”に保存」</b>",a:"操作はいりません。そのまま待てば自動で保存されます",n:"赤い文字（〇〇を削除）は選ばないように注意"},
+ {t:"写真（フォト・ギャラリー）アプリで見てみる",i:"<b>「写真」</b>アプリを開いて、撮った画面があるか確かめる",a:"<b>「フォト」</b>アプリ（Galaxyは<b>「ギャラリー」</b>）を開いて確かめる"}
+]);
+
+/* ===== 5 緊急SOS ===== */
+CUR=5;
+const S5="緊急SOS";
+/* スイッチ付きの設定画面（模式図）。rows: [名前, true=オン/false=オフ/null=矢印の項目, 小さな説明]
+   o.os: 'i' or 'a'、o.hi: 強調する行、o.top: Android の上部の大きなスイッチ */
+function s5_sw(title,rows,o){o=o||{};let ios=o.os!='a',on=ios?'#34C759':'#3B6D11';
+  let s=R(0,0,252,592,ios?'#F2F2F7':'#EEF2EA',{rx:0})+status();
+  s+=T(14,74,"＜",22,{f:ios?'#185FA5':'#3B6D11'})+T(126,76,title,22,{a:'middle',b:1});let y=104,tap=null;
+  if(o.top){s+=R(10,y,232,64,o.top[1]?'#C7DDB5':'#E0E0E0',{rx:32})+T(30,y+40,o.top[0],17,{b:1});
+    s+=s5_tg(200,y+32,o.top[1],on);if(o.hi==='top')tap={x:200,y:y+32};y+=82;}
+  if(o.text){o.text.forEach((t,k)=>{s+=T(16,y+18+k*22,t,14,{f:'#555'})});y+=o.text.length*22+12;}
+  let h=72;s+=R(10,y,232,rows.length*h,'#fff',{rx:14});
+  rows.forEach((r,k)=>{let yy=y+k*h,hi=k===o.hi,cx=212,cy=yy+h/2;
+    if(hi)s+=R(12,yy+2,228,h-4,'#FFF1EA',{rx:12,s:OR,sw:3});
+    let lines=r[0].split('\n');lines.forEach((t,j)=>{s+=T(22,yy+(r[2]?30:40)-(lines.length-1)*10+j*20,t,15,{b:hi||r[1]===true&&o.bold})});
+    if(r[2])s+=T(22,yy+54,r[2],12,{f:'#777'});
+    if(r[1]===null)s+=T(232,yy+42,"›",22,{f:'#aaa',a:'end'});else s+=s5_tg(cx,cy,r[1],on);
+    if(k<rows.length-1)s+=`<line x1="20" x2="232" y1="${yy+h}" y2="${yy+h}" stroke="#ddd"/>`;
+    if(hi)tap=r[1]===null?{x:126,y:cy}:{x:cx,y:cy};});
+  return {svg:s,tap};}
+/* Pixel の未設定時の「緊急 SOS」画面（模式図）：説明文＋「設定を開始」ボタン */
+function s5_start(){let s=R(0,0,252,592,'#EEF2EA',{rx:0})+status();
+  s+=T(14,74,"＜",22,{f:'#3B6D11'})+T(126,76,"緊急 SOS",22,{a:'middle',b:1});
+  s+=`<circle cx="126" cy="190" r="50" fill="#D93025"/>`+T(126,202,"SOS",30,{f:'#fff',a:'middle',b:1});
+  ["電源ボタンを素早く5回以上","押すと、緊急通報などが","できます"].forEach((t,k)=>{s+=T(126,290+k*26,t,16,{a:'middle',f:'#444'})});
+  s+=R(46,470,160,60,'#FFF1EA',{rx:30,s:OR,sw:3})+R(52,476,148,48,'#3B6D11',{rx:24})+T(126,507,"設定を開始",19,{f:'#fff',a:'middle',b:1});
+  return {svg:s,tap:{x:126,y:500}};}
+function s5_tg(cx,cy,v,on){return R(cx-20,cy-12,40,24,v?on:'#C8C8CC',{rx:12})+`<circle cx="${v?cx+8:cx-8}" cy="${cy}" r="10" fill="#fff"/>`;}
+
+scene("🆘","もしものとき、すぐに助けを呼ぶ","ボタン操作だけで、110番や119番に通報できます","⑤ 緊急SOS");
+info(S5,"はじめにお願い",null,`<div class="note warn" style="font-size:38px;line-height:1.5;padding:26px 36px"><b style="font-size:44px">ボタンの操作は、実際にはしないでください</b>本当に通報されてしまいます。見て覚えるだけにしましょう。<br>※「設定」の画面を見るだけなら通報されません。一緒にやってみましょう。</div>
+<div style="font-size:38px;line-height:1.7;color:#333">この順番で説明します：<br>① 使えるように設定する → ② 呼び出し方 → ③ 間違えたときの止め方 → ④ 緊急連絡先</div>`);
+
+{
+/* ---------- ① 使えるように設定する ---------- */
+const iSet=list("設定",["一般","アクセシビリティ","画面表示と明るさ","Siri","緊急SOS","バッテリー"],{hi:4});
+step('i',S5,"① 設定 1 / 2","<em>「設定」</em>を開き、下へ動かして<em>「緊急SOS」</em>をタップします",iSet.svg,{t:'tap',...iSet.tap},"赤い「SOS」のマークが目印です");
+const iSw=s5_sw("緊急SOS",[["長押ししてから\n放して通報",true],["ボタンを5回押して\n通報",false],["目立たない形で\n通報",false]],{os:'i',hi:0,text:["サイドボタンと音量ボタンを","長押しすると緊急電話"]});
+step('i',S5,"① 設定 2 / 2","<em>「長押ししてから放して通報」</em>が<em>オン（緑色）</em>か確認します",iSw.svg,{t:'tap',...iSw.tap},"最初からオン（緑色）のことが多いです。灰色のときは、タップして緑色にします。「ボタンを5回押して通報」は誤って押しやすいので、必要な方だけオンに。「目立たない形で通報」はオフのままにします",[OLD("ホームボタンのあるiPhoneは「ボタンを5回押して通報」がおもな方法です。オンになっているか確認しましょう")]);
+/* 「ディスプレイとタップ 」末尾の半角空白は、文字を少し小さくして「›」と重ならないようにするため */
+const aSet=list("設定",["ネットワーク","接続済みのデバイス","アプリ","通知","ディスプレイとタップ ","緊急情報と緊急通報"],{hi:5});
+step('a',S5,"① 設定 1 / 3","<em>「設定」</em>を開き、下へ動かして<em>「緊急」</em>と書かれたメニューをタップします",aSet.svg,{t:'tap',...aSet.tap},"見つからないときは、設定の上の検索に「SOS」と入れて探せます",[['old','機種による名前の違い','Pixel「緊急情報と緊急通報」<br>AQUOS「安全性と緊急情報」<br>Galaxy「安全および緊急」']]);
+/* タイトルが長く「＜」と重なるため、戻るマーク（back）は付けない */
+const aSafe=list("緊急情報と緊急通報",["医療に関する情報","緊急連絡先","緊急SOS","災害情報アラート"],{hi:2});
+step('a',S5,"① 設定 2 / 3","<em>「緊急SOS」</em>をタップします",aSafe.svg,{t:'tap',...aSafe.tap},"AQUOS・Pixel・Galaxy、どれも「緊急SOS」という名前です");
+const aSw=s5_start();
+step('a',S5,"① 設定 3 / 3","<em>「設定を開始」</em>と出ていたら、<em>まだ使えない状態</em>です",aSw.svg,{t:'tap',...aSw.tap},"タップして、画面の案内に沿って進めます。「仕組み」「緊急サービスへの発信」などが並んでいれば、もう使える状態です",[GX("「カウントダウン」をオンにすると自動で通報します（最初はオフ。オフでも5回押すと大きな警告音が鳴ります）")]);
+
+/* ---------- ② 呼び出し方 ---------- */
+step('i',S5,"② 呼び出し方 1 / 2","右の<em>サイドボタン</em>と左の<em>音量ボタン</em>を<em>同時に長押し</em>し続けます",powerI(true),{t:'btn',ids:['side','up'],mode:'long'},"カウントダウン中は<b>大きな警報音</b>が鳴ります（驚かないように）。終わってから指を離すと発信されます",[OLD("右側（または上）のボタンを素早く5回押します")]);
+step('i',S5,"② 呼び出し方 2 / 2","または、画面の<em>「緊急SOS」</em>を右へなぞります",powerI(true),{t:'swipe',x1:46,y1:410,x2:210,y2:410},"通報先（警察 110・海上保安庁 118・火事／救急 119）を選ぶ画面が出たら、選んでタップします");
+step('a',S5,"② 呼び出し方","<em>電源ボタン</em>を<em>素早く5回以上</em>押します",home('a'),{t:'btn',ids:['pw'],mode:'five'},"その後は<b>画面に従います</b>。設定により「赤い丸を約3秒長押しで発信」か「カウントダウンの後に自動で発信」になります",[GX("右側の「サイドボタン」を素早く5回以上押します。最初の設定では大きな警告音が鳴り、自動では発信しません")]);
+
+/* ---------- ③ 間違えたときの止め方 ---------- */
+const iK=countdown("停止");
+step('i',S5,"③ 止め方","間違えたときは、<em>すぐ指を離し</em>、<em>「停止」</em>をタップします",iK.svg,{t:'tap',...iK.tap},"続けて出てくる<b>「通話を停止」</b>をタップすれば、通報されません");
+const aK=countdown("キャンセル");
+step('a',S5,"③ 止め方","間違えたときは、画面下の<em>「キャンセル」</em>を<em>横になぞり</em>ます",aK.svg,{t:'swipe',x1:60,y1:502,x2:192,y2:502},"機種によってはタップで止まります。もし電話がつながってしまったら、切らずに「間違えました」と伝えます");
+
+/* ---------- ④ 緊急連絡先・メディカルID ---------- */
+const iC=s5_sw("緊急SOS",[["長押ししてから\n放して通報",true],["ボタンを5回押して\n通報",false],["目立たない形で\n通報",false],["ヘルスケアで\n緊急連絡先を設定",null]],{os:'i',hi:3});
+step('i',S5,"④ 緊急連絡先","家族を<em>緊急連絡先</em>に登録しておきましょう",iC.svg,{t:'tap',...iC.tap},"「緊急SOS」の画面を下へ動かすと「ヘルスケアで緊急連絡先を設定」があります。「ヘルスケア」アプリの<b>「メディカルID」</b>に、家族の電話番号を登録します。通報の後、登録した人に居場所が知らされます");
+const aC=list("緊急情報と緊急通報",["医療に関する情報","緊急連絡先","緊急SOS","災害情報アラート"],{hi:1});
+step('a',S5,"④ 緊急連絡先","家族を<em>「緊急連絡先」</em>に登録しておきましょう",aC.svg,{t:'tap',...aC.tap},"AQUOSも同じ「安全性と緊急情報」の画面にあります。Pixelは「緊急情報サービス」アプリや、SOSの設定の途中でも登録できます。「医療に関する情報」には血液型・アレルギーなども登録できます",[GX("「安全および緊急」→「緊急連絡先」から登録します")]);
+}
+practice([
+ {t:"緊急SOSの画面を開く",i:"「設定」→下へ動かす→「緊急SOS」（赤いSOSマーク）",a:"「設定」→「緊急」のメニュー→「緊急SOS」",n:"AQUOS「安全性と緊急情報」、Galaxy「安全および緊急」。なければ検索で「SOS」"},
+ {t:"使える状態か見る",i:"「長押ししてから放して通報」が緑色ならオン",a:"「設定を開始」と出ていたら、まだ使えない状態",n:"ボタンは押さない（本当に通報／警告音）。設定を見るだけならOK"},
+ {t:"緊急連絡先を見る",i:"同じ画面を下へ→「ヘルスケアで緊急連絡先を設定」",a:"ひとつ前の画面に戻る→「緊急連絡先」",n:"家族の電話番号が入っているか確認します"}
+]);
+
+/* ===== 6 まとめ ===== */
+CUR=6;
+info("まとめ",null,null,`<table class="sum"><tr><th>やりたいこと</th><th>iPhone</th><th>Android</th></tr>
+<tr><td>① ライト</td><td class="i">ロック画面の左下のフラッシュライトを長押し</td><td class="a">上からなぞる → ライト</td></tr>
+<tr><td>② 文字を大きく</td><td class="i">設定 → アクセシビリティ → 画面表示とテキストサイズ → さらに大きな文字</td><td class="a">設定 → ディスプレイ（とタップ） → 表示サイズとテキスト</td></tr>
+<tr><td>③ マナーモード</td><td class="i">アクションボタンを長押し</td><td class="a">音量ボタン → いちばん上の丸いマーク → バイブレーション</td></tr>
+<tr><td>③ サイレントモード</td><td class="i">右上から下へ → 集中モードのボタン → おやすみモード</td><td class="a">上から2回なぞる →「モード」（サイレント モード）</td></tr>
+<tr><td>③ 再起動</td><td class="i">サイドボタン＋音量を長押し → 電源オフ → 入れ直す</td><td class="a">上から2回なぞる → 電源のマーク → 再起動</td></tr>
+<tr><td>④ スクリーンショット</td><td class="i">サイドボタン＋音量（上） → 右上のボタン → "写真"に保存</td><td class="a">電源ボタン＋音量（下）</td></tr>
+<tr><td>⑤ 緊急SOS</td><td class="i">サイドボタン＋音量を長押し<br>設定 → 緊急SOS で確認</td><td class="a">電源ボタンを素早く5回<br>設定 →「緊急」の付くメニュー → 緊急SOS</td></tr></table>`);
+SL.push(`<div class="slide title"><div class="emo">📱✨</div><h1>おつかれさまでした</h1><div class="grp">基本操作グループ</div><p>わからなかったところを、一緒に確認しましょう</p><div class="tm"><a class="back" href="index.html">◀ 第1回のページへ戻る</a><br>iPhone、Siri、App Store は Apple Inc. の商標です。Android、Pixel、Chrome、Gmail、Gemini、Google Play は Google LLC の商標です。<br>その他の会社名・製品名は、各社の商標または登録商標です。画面の図は説明用の模式図で、機種やバージョンにより実際の表示と異なる場合があります（2026年11月時点）。</div></div>`);
+
+
+/* ---------- player ---------- */
+let cur=0;const sl=document.getElementById('sl');
+function show(i){cur=Math.max(0,Math.min(SL.length-1,i));sl.innerHTML=SL[cur];
+  document.getElementById('pg').textContent=(cur+1)+" / "+SL.length;document.getElementById('bar').style.width=((cur+1)/SL.length*100)+"%";
+  try{location.hash=cur+1}catch(e){}}
+function fit(){let s=Math.min(innerWidth/1600,innerHeight/900);document.getElementById('stage').style.transform=`translate(-50%,-50%) scale(${s})`}
+addEventListener('resize',fit);fit();
+addEventListener('keydown',e=>{if(["ArrowRight","PageDown"," ","Enter","ArrowDown"].includes(e.key)){show(cur+1);e.preventDefault()}
+  else if(["ArrowLeft","PageUp","ArrowUp","Backspace"].includes(e.key)){show(cur-1);e.preventDefault()}
+  else if(e.key=="Home")show(0);else if(e.key=="End")show(SL.length-1);
+  else if(e.key=="f"||e.key=="F"){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
+addEventListener('click',e=>{if(e.target.closest('a'))return;e.clientX<innerWidth/3?show(cur-1):show(cur+1)});
+show((parseInt(location.hash.slice(1))||1)-1);
+</script>
+</body>
+</html>

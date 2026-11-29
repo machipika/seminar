@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>第1回 まとめ（Android）｜スマホの使い方 知りたい講座</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Meiryo","メイリオ","Hiragino Sans","Noto Sans JP",sans-serif;color:#222;background:#EAF6FF;line-height:1.7;font-size:19px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 40px}
+header{text-align:center;padding:18px 8px 10px}
+header .series{display:inline-block;background:#FFE14D;color:#1D3F8F;font-weight:bold;padding:4px 18px;border-radius:10px;font-size:16px}
+header h1{color:#1D3F8F;font-size:28px;line-height:1.35;margin-top:10px}
+header p{color:#444;font-size:17px;margin-top:6px}
+.card{background:#fff;border-radius:18px;padding:18px 20px;margin:16px 0;box-shadow:0 3px 0 #BBDDF5}
+.card h2{font-size:23px;color:#1D3F8F;margin-bottom:8px;line-height:1.4}
+.btn{display:block;text-decoration:none;color:#fff;font-weight:bold;font-size:22px;text-align:center;padding:16px 12px;border-radius:16px;margin:12px 0;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.btn small{display:block;font-size:15px;font-weight:normal;opacity:.95}
+.ios{background:#1F5FBF}.and{background:#2E9A3E}
+.ios-l{color:#1F5FBF;background:#fff;border:3px solid #1F5FBF;box-shadow:none}
+.and-l{color:#2E9A3E;background:#fff;border:3px solid #2E9A3E;box-shadow:none}
+.pink{background:#E4387E}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+.hint{font-size:16px;color:#555}
+.back{display:inline-block;margin-top:8px;color:#1F5FBF;font-weight:bold;text-decoration:none;font-size:17px}
+footer{font-size:13px;color:#666;line-height:1.6;margin-top:28px;text-align:center}
+/* まとめページ */
+.sec h2{display:flex;align-items:center;gap:10px}
+.sec h2 .no{flex:none;width:36px;height:36px;border-radius:50%;color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center}
+.theme-i .sec h2 .no{background:#1F5FBF}.theme-a .sec h2 .no{background:#2E9A3E}
+.sec h3{font-size:19px;margin:12px 0 4px;color:#333;border-left:6px solid #E4387E;padding-left:8px}
+.sec ol,.sec ul{padding-left:1.5em}
+.sec li{margin:3px 0}
+.sec b{color:#C2185B}
+.tip{background:#F3F3F3;border-radius:10px;padding:8px 12px;margin-top:8px;font-size:16px}
+.warn{background:#FCEBEB;border:2px solid #E24B4A;color:#791F1F;border-radius:10px;padding:8px 12px;margin:6px 0;font-size:17px;font-weight:bold}
+.tag{display:inline-block;font-size:14px;font-weight:bold;color:#fff;background:#888;border-radius:8px;padding:0 8px;margin-right:4px;vertical-align:1px}
+.print{display:block;margin:10px auto 0;font-size:16px;padding:8px 22px;border-radius:20px;border:2px solid #1D3F8F;background:#fff;color:#1D3F8F;font-weight:bold;cursor:pointer;font-family:inherit}
+@media print{
+  body{background:#fff;font-size:11pt;line-height:1.45}
+  .wrap{max-width:none;padding:0;column-count:2;column-gap:6mm}
+  header,footer{column-span:all}
+  .sec ol,.sec ul{padding-left:1.2em}
+  .print,.back,.noprint{display:none}
+  header{padding:0 0 4px} header h1{font-size:15pt;margin-top:2px} header p{font-size:9.5pt;margin:0} header .series{font-size:9pt}
+  .card{box-shadow:none;border:1px solid #bbb;padding:6px 10px;margin:0 0 4px;break-inside:auto} .sec h3,.card h2{break-after:avoid} .sec li,.tip{break-inside:avoid}
+  .card h2{font-size:12pt;margin-bottom:2px} .sec h2 .no{width:22px;height:22px;font-size:11pt} .sec h3{font-size:12pt;margin:6px 0 2px}
+  .tip,.warn{font-size:10pt;padding:3px 7px;margin-top:4px} .tag{font-size:9pt}
+  footer{font-size:8pt;margin-top:4px;line-height:1.35}
+  @page{size:A4;margin:8mm}
+}
+</style>
+</head>
+<body class="theme-a">
+<div class="wrap">
+
+<header><span class="series">スマホの使い方 知りたい講座　第1回</span>
+<h1>基本操作のまとめ（Android）</h1>
+<p class="hint">AQUOS・Pixel・Galaxy で名前が違うところは、それぞれ書いています</p>
+<button class="print" onclick="print()">🖨 印刷する</button></header>
+
+<div class="card sec"><h2><span class="no">1</span>ライトをつける・消す</h2>
+<ul>
+<li>画面の<b>上から下へ</b>なぞる →<b>「ライト」</b>をタップ（もう一度タップで消える）</li>
+<li>「ライト」が見つからないときは、もう一度下へなぞる</li>
+<li>声で頼む：「OK Google、ライトをつけて」（消すときは「ライトを消して」）</li>
+</ul>
+<div class="tip"><span class="tag">Galaxy</span>画面の<b>右上</b>から下へなぞります<br><span class="tag">Pixel</span>設定 → システム → ジェスチャー →「クイックタップでアクションを開始」→「ライトを切り替える」で、裏側を2回たたいてつけられます</div>
+</div>
+
+<div class="card sec"><h2><span class="no">2</span>文字を大きくする</h2>
+<ol>
+<li>ホーム画面の<b>「設定」</b>をタップ</li>
+<li><b>「ディスプレイとタップ」</b>をタップ（AQUOS・Galaxyは<b>「ディスプレイ」</b>）</li>
+<li><b>「表示サイズとテキスト」</b>をタップ（Galaxyは<b>「文字サイズとフォントスタイル」</b>）</li>
+<li><b>「フォントサイズ」</b>のつまみを<b>右へ</b>動かす（Galaxyは<b>「文字サイズ」</b>）</li>
+</ol>
+<div class="tip">「設定」が見つからないとき：画面を下から上へなぞる → 上の検索欄に「せってい」<br>メニューが見つからないとき：設定の上の検索に「フォント」と入れても探せます</div>
+</div>
+
+<div class="card sec"><h2><span class="no">3</span>音を消す・電源を入れ直す</h2>
+<h3>マナーモード</h3>
+<ul>
+<li>右側の<b>音量ボタン</b>を1回押す → つまみのいちばん上の丸いマーク（ベル）→<b>「バイブレーション」</b></li>
+<li>戻すときは、同じ操作で<b>「着信音」</b></li>
+</ul>
+<div class="tip"><span class="tag">AQUOS</span>「マナーOFF」「バイブ」「ミュート」と表示されます<br><span class="tag">Galaxy</span>音量をいちばん下まで下げるとバイブになります</div>
+<h3>サイレントモード</h3>
+<ul>
+<li>画面の<b>上から下へ2回</b>なぞる →<b>「モード」</b>のボタンの左側のマークをタップ（「サイレント モード」という名前のことも）</li>
+<li>戻すときは、同じボタンをもう一度タップ</li>
+</ul>
+<div class="tip"><span class="tag">AQUOS</span>設定 →「音とバイブレーション」→「サイレント モード」でオン<br><span class="tag">Galaxy</span>右上から下へなぞる →「通知をミュート」</div>
+<h3>電源を入れ直す（再起動）</h3>
+<ul><li>画面の<b>上から下へ2回</b>なぞる →<b>電源のマーク</b>→<b>「再起動」</b>（Galaxyは右上から下へなぞる）</li></ul>
+<div class="tip">ボタンで電源メニューを出す方法：<br><span class="tag">Pixel</span>電源ボタン＋音量（上）を数秒長押し<br><span class="tag">AQUOS</span>電源ボタン＋音量（上）を同時に押す（指紋センサーのボタンが電源です）<br><span class="tag">Galaxy</span>サイドボタン＋音量（下）を3秒以上長押し<br>※ 電源ボタンだけを長押しすると「Gemini（ジェミニ）」が起動する機種があります。そのときは戻るボタンで閉じます</div>
+</div>
+
+<div class="card sec"><h2><span class="no">4</span>画面を写真に残す（スクリーンショット）</h2>
+<ol>
+<li>右側の<b>電源ボタン</b>と<b>音量（下）</b>を<b>同時に押して、すぐ離す</b></li>
+<li>左下に小さな画像が出ます。そのまま待てば保存されます</li>
+</ol>
+<div class="tip">撮った画面は<b>「フォト」</b>アプリ（Galaxyは<b>「ギャラリー」</b>）で見られます<br>ほかの撮り方：<br><span class="tag">Pixel</span>画面の下から上へなぞって指を止める →「スクリーンショット」<br><span class="tag">AQUOS</span>「Clip Now」：画面の左上か右上の角を長押し（設定 →「AQUOSトリック」でオン）<br><span class="tag">Galaxy</span>「スワイプキャプチャ」：手のひらの横側で画面をなでる（設定 →「便利な機能」でオン。使えない機種もあります）</div>
+</div>
+
+<div class="card sec"><h2><span class="no">5</span>もしものときの「緊急SOS」</h2>
+<div class="warn">⚠ 本当に110番・119番などへ通報されたり、大きな警告音が鳴ったりします。練習でボタンを押さないでください</div>
+<h3>使えるか確認する</h3>
+<ul>
+<li><b>「設定」→「緊急」の付くメニュー→「緊急SOS」</b></li>
+<li><b>「設定を開始」</b>と出ていたら、まだ使えない状態です。タップして案内に沿って進めます</li>
+</ul>
+<div class="tip">メニューの名前：<span class="tag">Pixel</span>緊急情報と緊急通報　<span class="tag">AQUOS</span>安全性と緊急情報　<span class="tag">Galaxy</span>安全および緊急<br>見つからないときは、設定の上の検索に「SOS」と入れます</div>
+<h3>呼び出し方</h3>
+<ul><li><b>電源ボタン</b>を<b>素早く5回以上</b>押す → あとは画面に従う</li></ul>
+<div class="tip"><span class="tag">Galaxy</span>右側の「サイドボタン」を素早く5回以上。最初の設定では大きな警告音が鳴り、自動では発信しません</div>
+<h3>間違えたとき</h3>
+<ul><li>画面下の<b>「キャンセル」</b>を横になぞる（機種によってはタップ）。電話がつながってしまったら、切らずに「間違えました」と伝えます</li></ul>
+<h3>緊急連絡先を登録する</h3>
+<ul><li>「緊急」の付くメニューの中の<b>「緊急連絡先」</b>から、家族を登録します</li></ul>
+</div>
+<a class="back noprint" href="index.html">◀ 第1回のページへ戻る</a>
+<footer>iPhone、Siri、App Store は Apple Inc. の商標です。Android、Pixel、Chrome、Gmail、Gemini、Google Play は Google LLC の商標です。その他の会社名・製品名は、各社の商標または登録商標です。<br>内容は2026年11月時点のものです。機種やバージョンにより、名前や表示が異なる場合があります。</footer>
+</div>
+</body>
+</html>
